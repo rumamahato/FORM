@@ -1,0 +1,45 @@
+.form{
+    text-align: center;
+    color: brown;
+    font-size: 40px;
+}
+h2{
+    text-align: center;
+    font-size: 50px;
+}
+.container{
+    width: 600px;
+    height: 800px;
+    background-color: rgb(193, 230, 241);
+    border-radius: 10px;
+    border-color: black;
+    border-width: 20px;
+    position: relative;
+    left:20px;   
+
+}
+.active{
+    text-align: left;
+    padding:50px;
+    font-size: 20px;
+}
+.placeholder1{
+    height:30px;
+    width: 300px;
+}
+.image{
+    text-align: left;
+    position: relative;
+    left:690px;
+    bottom:800px;
+    border-radius:20px;
+}
+.bottom{
+    width: 80px;
+    height: 30px;
+    background-color: rgba(125, 84, 238, 0.719);
+    border-radius:5px;
+    position: relative;
+    bottom: 40px;
+    left:40px;
+}

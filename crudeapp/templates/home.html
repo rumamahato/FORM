@@ -1,0 +1,54 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css">
+    <link href="{% static 'css/style.css' %}" rel="stylesheet">
+</head>
+<body>
+
+        
+    <h1 class="form"> This is form page </h1><br>
+    <form class="container" id="container">
+        <h2>form</h2>
+        <div class="active">
+            <label for="name">Full Name:</label><br>
+            <input type="text" id="name" name="name" class="placeholder1" Placeholder="Enter Your Name"><br><br>
+            
+            <label for="address">DOB:</label><br>
+            <input type="date" id="DOB" name="DOB" class="placeholder1" placeholder="Enter Your DOB" required><br><br>
+            
+            <label for="address">Address:</label><br>
+            <input type="text" id="address" name="address" class="placeholder1" placeholder="Enter Your Address" required><br><br>
+            
+            <label>Gender:</label><br>
+            <label for="male">male</label>
+            <input type="radio" id="male" name="gender" value="male">
+            <label for="female">Female</label>     
+            <input type="radio" id="Female" name="gender" value="Female"><br><br>
+            
+            <label for="contact">Contact:</label><br>
+            <input type="tel" id="Contact" name="Contact" class="placeholder1" placeholder="Enter Your Contact" required><br><br>
+            
+            <label for="email">Email:</label><br>
+            <input type="email" id="email" name="email" class="placeholder1" placeholder="Enter Your Email" required><br><br>
+            
+            <label for="password">Password:</label><br>
+            <input type="password" id="Password" email="Password" class="placeholder1" placeholder="Enter Your Password" required><br><br>
+                        
+        </div>  
+        <button type="button" class="bottom">Submit</button>
+  
+    </form>
+    <div class="image">
+        <img src="{% static 'images\shutterstock_451312615-scaled.jpg' %}" alt="My Photo"width="750px" height="800px">
+    </div>
+
+    <script src="static/js/script.js"></script>
+
+</body>
+<script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js"></script>
+</html>
