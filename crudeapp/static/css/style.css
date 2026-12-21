@@ -1,5 +1,5 @@
-.body{
-    overflow: hidden;
+body{
+    overflow-x: hidden;
 }
 h2{
     text-align: center;
@@ -264,14 +264,121 @@ h2{
 .section{
     width:100%;
     height:950px;
-    background-color: rgb(131, 207, 236);
+    background-color: rgb(238, 144, 144);
     border-radius: 10px;
 }
 .work{
     width: 100%;
-    height:1000px;
-    background-color: rgb(138, 232, 248);
+    height:800px;
+    background-color: rgb(248, 142, 138);
     border-radius: 10px;
+}
+.mywork span{
+    color: blue;
+    font-size: 20px;
+    font-weight: bolder;
+}
+.mywork{
+    text-align: center;
+}
+.mywork p {
+    font-size: 20px;
+}
+.project h3{
+    font-weight:bold;
+    position: relative;
+    left:15px;
+    top:200px;
+}
+.momos{
+    width: 400px;
+    height: 600px;
+    background-color: #3d3d3f;
+    border-radius: 10px;
+    margin: auto;
+    position: relative;
+    bottom:50px;
+    right:300px;
+}
+.momos h3 {
+    text-align: center;
+    color:white;
+    padding: 10px;
+}
+.momos p {
+    color:white;
+    padding: 10px;
+
+}
+.momosgit{
+    width: 390px;
+    height: 50px;
+    background-color: #e2a0ce;
+    border-radius: 20px;
+    padding: 10px;
+}
+.momosgit{
+    text-align: center;
+}
+.E-Commerce{
+    width: 400px;
+    height: 600px;
+    background-color: #3d3d3f;
+    border-radius: 10px;
+    margin-left: 660px;
+    position: relative;
+    bottom: 650px;
+}
+.E-Commerce h3 {
+    text-align: center;
+    color:white;
+    padding: 10px;
+}
+.E-Commerce p {
+    color:white;
+    padding: 10px;
+    
+}
+.momosgit{
+    width: 390px;
+    height: 50px;
+    background-color: #e2a0ce;
+    border-radius: 20px;
+    padding: 10px;
+}
+.momosgit{
+    text-align: center;
+}
+.crud{
+    width: 400px;
+    height: 600px;
+    background-color: #3d3d3f;
+    border-radius: 10px;
+    margin-left: 1070px;
+    position: relative;
+    bottom: 1250px;
+}
+.crud h3 {
+    text-align: center;
+    color:white;
+    padding: 10px;
+}
+.crud p {
+    color:white;
+    padding: 10px;
+    
+}
+.momosgit{
+    width: 250px;
+    height: 50px;
+    background-color: #e2a0ce;
+    border-radius: 20px;
+    padding: 10px;
+    position: relative;
+    left:60px;
+}
+.momosgit{
+    text-align: center;
 }
 .footer {
     width: 100%;
