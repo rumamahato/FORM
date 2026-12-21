@@ -39,8 +39,8 @@
         </h1><br>
         <h2 class="hero-h2">Python & Django Developer</h2><br>
         <p>
-            I a Python and Django Developer. I enjoy creating simple and responsive websites. 
-            I love learning new things and building useful web projects.
+           I enjoy creating websites and learning new things.<p>
+           I like coding and building simple projects.
         </p>
                 
     </div>
@@ -49,65 +49,100 @@
         <img src="{% static 'images\0a01de9c-43e0-4cb7-9d26-7e906f6b97fc.png' %}" alt="Ruma" width="460px" height="600px">
     </div>
 </div>
-<section class="about">
-    <h3>About Us</h3><br>
+<section class="about"><br>
+    <h2>About Us</h2><br>
     
-    <h4><i>I have completed my Diploma in Civil Engineering. Later, I became interested in the IT field and started
-        learning Python, Django, and Software Testing (QA).
-
-I have learned how to build websites, work with databases, and test software. I enjoy learning new things, improving my skills, and working on different projects.
-
-I believe in learning step by step and growing through practice and experience.<i></h4>
+    <p><i>I have completed my Diploma in Civil Engineering. During my studies, <p>
+        I developed an interest in technology and decided to explore the IT field.<p>
+        I started learning Python and Django to understand web development. <p>
+        I also learned Software Testing (QA), where I gained knowledge of checking applications<p>
+        and finding errors. My journey has helped me explore different fields, gain new knowledge,<p>
+        and understand how technology works. I am always happy to learn, try new things, and gain practical experience.<i></p><br>
 
 </section><br>
+<section>
+    <h3 class="civil"> Diploma In Civil Engineer </h3><br>
+    <div id="civil">
+        <p>
+            Civil Engineering is about designing, planning, and constructing buildings,<p> roads, bridges, 
+            and other structures. <p>I studied Civil Engineering and learned about construction,<p> building design, 
+            estimation, and technical drawing.
+        </p>        
+    </div>
+    <div class="image2">
+    <img src="{% static 'images/image.png' %}" alt="Ruma" width="350px" height="300px">
+    </div>
+</section>
 
-<style>
-  .slider-container {
-    width: 100%;
-    max-width: 1500px;
-    overflow: hidden;
-    border-radius: 10px;
-  }
-  .slides {
-    display: flex;
-    transition: transform 0.5s ease-in-out;
-  }
-  .slide {
-    min-width: 100%;
-    height: 750px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    font-size: 24px;
-    color: white;
-  }
-  .slide1 { background: #3498db; }
-  .slide2 { background: #2ecc71; }
-  .slide3 { background: #e74c3c; }
-</style>
+<section>
+    <h3 class="django"> Django </h3><br>
+    <div id="django">
+        <p>
+            Django is a Python framework used to build websites and web applications. <p>
+            I enjoy creating websites, working with databases, designing forms, and developing <p>
+            web projects using Python and Django.
+        </p>
+    </div>
+    <div class="image3">
+       <img src="{% static 'images/8337e065-5690-4a04-99e2-365da4fdd88c.png' %}" alt="Ruma" width="400px" height="300px">
+    </div>
+</section>
+<section>
+    <h3 class="QA"> Quality Assurance </h3><br>
+    <div id="QA">
+        <p>
+           QA is the process of checking software to make sure it works correctly. <p>
+            I have learned manual testing, automation testing, API testing, and bug reporting. <p>
+            I enjoy finding problems and helping improve software quality.
+        </p>
+    </div>
+    <div class="image4">
+       <img src="{% static 'images/qa-1.jpg' %}" alt="Ruma" width="400px" height="300px">
+    </div>
+</section>
+<section class="skills-section">
+    <div class="skills-heading">
+        <h2>My Skills</h2>
+        <p>Here are some skills and technologies I have learned.</p>
+    </div>
+    <div class="container">
+        <h1>Python & Django</h1><br>
+         <p>Skills related to web development and programming.</p><br>
+           <ol class="ol" type="i">
+                <li>Python</li>
+                <li>Django</li>
+                <li>HTML & CSS</li>
+                <li>Bootstrap</li>
+                <li>JavaScript (Basic)</li>
+                <li>db.SQLite</li>
+                <li>Git & GitHub</li>
+            </ol>
+    </div>
+    <div class="container2">
+        <h1>Software QA</h1><br>
+        <p>Skills related to software testing and quality.</p><br>
+         <ol class="ol" type="i">
+                <li>Manual Testing</li>
+                <li>Automation Testing</li>
+                <li>Selenium WebDriver</li>
+                <li>TestNG</li>
+                <li>API Testing (Postman)</li>
+                <li>Performance Testing (JMeter)</li>
+                <li>Bug Reporting</li>
+            <ol>
+    </div>    
+</section>
 
+<section class="work">
+    <div>
+        <h5>
+            My Works
+        </h5>
+    </div>
+</section><br>
 
-<div class="slider-container">
-  <div class="slides" id="slideTrack">
-    <div class="slide slide1">Slide 1: Welcome to My Portfolio</div>
-    <div class="slide slide2">Slide 2: Python & Django Developer</div>
-    <div class="slide slide3">Slide 3: Web Design & Projects</div>
-  </div>
-</div>
-
-<script>
-  let index = 0;
-  const slides = document.getElementById("slideTrack");
-  const totalSlides = document.querySelectorAll(".slide").length;
-
-  setInterval(() => {
-    index = (index + 1) % totalSlides;
-    slides.style.transform = `translateX(-${index * 100}%)`;
-  }, 8000); 
-</script>
-
-    
-    <form class="registration-box" id="container" method="POST"> 
+<section class="section">
+    <form class="registration-box" method="POST"> 
         {% csrf_token %}  
         <h2>Registration Form</h2>
         <div class="active">
@@ -147,6 +182,7 @@ I believe in learning step by step and growing through practice and experience.<
         </button>
        <a href="{% url 'index' %}"><button class="index" type="button">Index</button></a>
     </form><br><br><br><br>
+</section><br>
 
     <!-- Footer Section Start -->
    <footer class="footer">
@@ -192,7 +228,7 @@ I believe in learning step by step and growing through practice and experience.<
 
 <!-- Footer Section End -->
 
-<br><br><br>
+
     {% if messages %}
         {% for message in messages %}
             <p>{{ message }}</p>
