@@ -1,23 +1,17 @@
 from django.shortcuts import render, redirect
-from django.contrib import messages
 from .models import User
 
 def home(request):
-    if request.method == 'POST':  
+    if request.method == 'POST':
 
-        name = request.POST.get('name')   
-        dob = request.POST.get('dob')
-        address = request.POST.get('address')
-        gender = request.POST.get('gender')
-        contact = request.POST.get('contact')
-        email = request.POST.get('email')
+        name = request.POST.get('uname')
+        contact = request.POST.get('ucontact')
+        email = request.POST.get('uemail')
+        subject = request.POST.get('usubject')
+        message = request.POST.get('umessage')
 
-       
-        User.objects.create(name=name, dob=dob, address=address, gender=gender, contact=contact, email=email)
-        
+        User.objects.create(name=name,email=email,contact=contact,subject=subject,message=message)
+        return redirect('home')
     return render(request, 'home.html')
 
 
-def index(request):   
-    data=User.objects.all()
-    return render(request, 'index.html',{'data': data})

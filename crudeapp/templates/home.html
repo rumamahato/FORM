@@ -27,7 +27,6 @@
         <a href="">Contact</a>
     </div>
 
-    <a href="/contact/" class="btn">Let's Talk ↗</a>
 </nav>
 <div class="hero">
 
@@ -158,9 +157,9 @@
         <img src="{% static 'images\Co-je-projektové-řízení.webp' %}" alt="Ruma" width="400px" height="300px">
         <p>E-commerce is an online shopping platform where users can view products, add items to their cart,
              and place orders.It makes buying and selling products easy through the internet.</p><br>
-        <div class="momosgit">
+        <div class="ecogit">
             <a href="https://github.com/rumamahato/Ecommerce.git" target="_blank">
-            Restaurant Application </a>
+            E-Commerce </a>
         </div>
     </div>
 
@@ -178,68 +177,80 @@
 <section class="QAP">
     <div class="QAPs">
         <h3> Quality Assurance<h3>Projects</h3>
+        <h5>Software QA helps find bugs and <br>make sure websites and applications work properly.<br>
+        I have learned Manual, Automation, API, <br>and Performance Testing using tools like <br>
+        Selenium, Postman, JMeter,</h5>
     </div>
     <div class="QApro">
     <div class="QAproject">
         <h3>Automation</h3>
-        <img src="{% static 'images\3cd6cff7e80f0ce830831ee8f5fd3421404f7bd9-1600x900_9qq4h.webp' %}" alt="Ruma" width="400px" height="300px">
-        <p>A simple website for a momo restaurant. <p>Customers can see different types of momos, <p>
-        check the menu, and know about the restaurant.</p><br>
+        <img src="{% static 'images\qa-1.jpg' %}" alt="Ruma" width="400px" height="300px">
+        <p>This is a web automation testing project using<br> Selenium WebDriver,
+            Java, and TestNG. It tests <br>website features and helps 
+            identify bugs to improve software quality.</p><br>
         <div class="QAgit">
             <a href="https://github.com/rumamahato/Automation-.git" target="_blank">
             Automation </a>
         </div>
+    </div>
+    <div class="QApro2">
+    <div class="QAproject2">
+        <h3>Automation test</h3>
+        <img src="{% static 'images\Selenium-Automation.png' %}" alt="Ruma" width="400px" height="300px">
+        <p>This project is a Selenium automation testing <br> using Java and TestNG.
+            It tests website features like <br>login, product selection, shopping cart, and checkout.</p><br>
+        <div class="QAgit2">
+            <a href="https://github.com/rumamahato/AutomationTest.git" target="_blank">
+            Automation Test</a>
+        </div>
+    </div>
     </div>
     </div>    
 </section>
 <section class="section">
     <form class="registration-box" method="POST"> 
         {% csrf_token %}  
-        <h2>Registration Form</h2>
+        <h2>Contact Us</h2>
         <div class="active">
             <label for="name">Full Name:</label><br>
-            <input type="text"id="name" name="name" class="placeholder1" placeholder="Enter Your Name"required>
-            <br><br>
-            <label for="DOB">DOB:</label><br>
-
-            <input type="date" id="DOB" name="dob" class="placeholder1" required> 
-            <br><br>
-       
-           <label for="address">Address:</label><br>
-            <input type="text" id="address" name="address" class="placeholder1" placeholder="Enter Your Address"
-                required>
-            <br><br>
-            <label>Gender:</label><br>
-            <label for="male">Male</label>
-            <input type="radio"id="male" name="gender" value="male" required>
-
-            <label for="female">Female</label>
-            <input type="radio"id="female"name="gender"value="female">
-            <br><br>
-
+            <input type="text"id="name" name="uname" class="placeholder1" placeholder="Enter Your Name"required>
+            <br><br>        
+           
             <label for="Contact">Contact:</label><br>
-            <input type="tel" id="Contact" name="contact" class="placeholder1" placeholder="Enter Your Contact" maxlength="10"
+            <input type="tel" id="Contact" name="ucontact" class="placeholder1" placeholder="Enter Your Contact" maxlength="10"
                 required>
             <br><br>
 
             <label for="email">Email:</label><br>
-            <input type="email" id="email" name="email" class="placeholder1" placeholder="Enter Your Email" required>
+            <input type="email" id="email" name="uemail" class="placeholder1" placeholder="Enter Your Email" required>
             <br><br>
 
+            <label for="subject">Subject</label><br>
+            <input type="text" id="subject" name="usubject" class="placeholder1"placeholder="Enter Your Subject" required>
+            <br><br>
+
+            <label for="message">Message</label><br>
+            <textarea id="message" name="umessage" class="placeholder2" placeholder="Enter Your Message"required></textarea>
+            <br><br>
             
         </div>
         <button type="submit" class="bottom">
             Submit
         </button>
-       <a href="{% url 'index' %}"><button class="index" type="button">Index</button></a>
+        
     </form><br><br><br><br>
+    <div class="formimg">
+        <img src="{% static 'images\shutterstock_451312615-scaled.jpg' %}" alt="Ruma" width="700px" height="720px">
+    </div>
 </section><br>
 
     <!-- Footer Section Start -->
    <footer class="footer">
     <div class="footer-box">
         <div class="footer-col">
-            <h3>Ruma <span>Mahato</span> <span class="mid">Quick Links</span> <span class="right">Connect Me</span></h3><br><br>
+            <h3>Ruma <span>Mahato</span> 
+
+            <label for="female"><an class="mid">Quick Links</span> <span class="right">Connect Me</span></h3><br><br>
             <img class="img" src="{% static 'images/WhatsApp Image 2026-08-12 at 2.57.40 PM.jpeg' %}"alt="Developer Workspace"
                 width="40px"height="50px"> Python & Django Developer passionate about <br>
                 building clean, simple, and responsive web applications.<br><br>
@@ -278,13 +289,6 @@
 </footer>
 
 <!-- Footer Section End -->
-
-
-    {% if messages %}
-        {% for message in messages %}
-            <p>{{ message }}</p>
-        {% endfor %}
-    {% endif %}    
 
     <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js"></script>
 </body>
