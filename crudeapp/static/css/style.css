@@ -1,9 +1,19 @@
-body{
-    overflow-x: hidden;
+html {
+    scroll-behavior: smooth;
 }
-h2{
+
+body {
+    overflow-x: hidden;
+    overflow-y: auto;
+}
+
+section {
+    scroll-margin-top: 100px;
+}
+h4{
     text-align: center;
-    font-size: 50px;
+    font-size: 30px;
+    padding:10px;
 }
 .registration-box {
     width: 600px;
@@ -32,21 +42,17 @@ h2{
 .bottom{
     width: 80px;
     height: 30px;
-    background-color: rgba(125, 84, 238, 0.719);
+    background-color: rgba(213, 205, 235, 0.719);
     border-radius:5px;
     position: relative;
     bottom: 40px;
     left:40px;
 }
-.formimg{
-    position: relative;
-    left:700px;
-    bottom:720px;
-}
+
 .index{
     width: 100px;
     height: 50px;
-    background-color: rgba(158, 210, 235, 0.986);
+    background-color: rgba(187, 218, 233, 0.986);
     border-radius:6px;
     position: relative;
     bottom: 40px;
@@ -158,7 +164,7 @@ h2{
 .about{
     text-align: center;
     font-size: 20px;
-    color:#744848
+    color:#a38282
 }
 .about p {
   color: black;
@@ -219,7 +225,7 @@ h2{
 .skills-section{
     width: 1500px;
     height: 545px;
-    background-color: rgb(168, 245, 219);
+    background-color: rgb(185, 224, 211);
     border-radius: 10px;
     position: relative;
     bottom:50px;
@@ -233,7 +239,7 @@ h2{
 .container{
     width: 500px;
     height:400px;
-    background-color: #e2acac;
+    background-color: #d4bbbb;
     border-radius: 10px;
     text-align: left;
     position: relative;
@@ -257,7 +263,7 @@ h2{
 .container2{
     width: 500px;
     height:400px;
-    background-color: #e2acac;
+    background-color: #d8bcbc;
     border-radius: 10px;
     margin: auto;   
     position: relative;
@@ -292,7 +298,7 @@ h2{
 .work{
     width: 100%;
     height:850px;
-    background-color: rgb(134, 70, 68);
+    background-color: rgb(196, 175, 174);
     border-radius: 10px;
 }
 .mywork span{
@@ -315,7 +321,7 @@ h2{
 .momos{
     width: 400px;
     height: 600px;
-    background-color: #3d3d3f;
+    background-color: #9c9caa;
     border-radius: 10px;
     margin: auto;
     position: relative;
@@ -350,7 +356,7 @@ h2{
 .momosgit{
     width: 200px;
     height: 50px;
-    background-color: #e2a0ce;
+    background-color: #d8bbcf;
     border-radius: 20px;
     padding: 10px;
     text-align: center;
@@ -361,7 +367,7 @@ h2{
 .E-Commerce{
     width: 400px;
     height: 600px;
-    background-color: #3d3d3f;
+    background-color: #a5a5bd;
     border-radius: 10px;
     margin-left: 660px;
     position: relative;
@@ -395,7 +401,7 @@ h2{
 .ecogit{
     width: 200px;
     height: 50px;
-    background-color: #e2a0ce;
+    background-color: #d6b9ce;
     border-radius: 20px;
     padding: 10px;
     text-align: center;
@@ -406,7 +412,7 @@ h2{
 .crud{
     width: 400px;
     height: 600px;
-    background-color: #3d3d3f;
+    background-color: #8a8a97;
     border-radius: 10px;
     margin-left: 1070px;
     position: relative;
@@ -440,7 +446,7 @@ h2{
 .crudgit{
     width: 200px;
     height: 50px;
-    background-color: #e2a0ce;
+    background-color: #c0a5b8;
     border-radius: 20px;
     padding: 10px;
     text-align: center;
@@ -467,7 +473,7 @@ h2{
 .QApro{
      width: 400px;
     height: 580px;
-    background-color: #744848;
+    background-color: #bb9898;
     border-radius: 10px;
     position: relative;
     left:400px;
@@ -492,7 +498,7 @@ h2{
 .QAgit{
     width: 250px;
     height: 50px;
-    background-color: #e2a0ce;
+    background-color: #d4abc8;
     border-radius: 20px;
     padding: 10px;
     position: relative;
@@ -503,7 +509,7 @@ h2{
 .QApro2{
     width: 400px;
     height: 580px;
-    background-color: #744848;
+    background-color: #b38f8f;
     border-radius: 10px;
     position: relative;
     left:600px;
@@ -526,9 +532,9 @@ h2{
     color: white;
 }
 .QAgit2{
-     width: 250px;
+    width: 250px;
     height: 50px;
-    background-color: #e2a0ce;
+    background-color: #bba0b3;
     border-radius: 20px;
     padding: 10px;
     position: relative;
@@ -536,73 +542,64 @@ h2{
     top:60px;
     text-align: center;
 }
+
 .footer {
-    width: 100%;
-    height: 450px;
-    background-color: #f19595;
-    border-radius: 5px;
-    padding-top: 10px; 
+    background: #3b3636;
+    color: white;
+    padding: 40px 50px 15px;
 }
 
 .footer-box {
-    width: 100%;
-    height: 50px;
-    background-color: #e2acac;
+    display: flex;
+    justify-content: space-between;
+    gap: 40px;
 }
 
-.footer-col {
-    padding-left: 50px;
+.footer-col,
+.link,
+.footer-contact {
+    flex: 1;
 }
 
-.footer-col h3 .mid {
-    margin-left: 450px;
- }
-
-.footer-col h3 .right {
-    margin-left: 400px; 
-    
+.footer h3 {
+    color: white;
+    margin-bottom: 20px;
 }
 
-.link{
-    text-align: center;
-    text-align: center;
-    text-decoration: none;
-   position: relative;
-   bottom:180px;
-   gap: 15px;   
-}
-.link a {
-    text-decoration: none;
-    color:black
-}
-.footer-contact{
-  text-align: right;
-  position: relative;
-  right: 70px;
-  bottom:450px;
-}
-.footer-contact p {
-    margin: 5px ;   
-}
-.social-links {
-    margin-right: 150px;
+.footer h3 span {
+    color: #00aaff;
 }
 
+.footer p {
+    line-height: 1.8;
+}
+
+.education li {
+    margin-bottom: 12px;
+}
+
+.link a,
 .social-links a {
-    color: black;
+    display: block;
+    color: white;
     text-decoration: none;
-    font-size: 18px;        
-    margin-bottom: 10px;    
+    margin-bottom: 15px;
 }
 
-.social-links i {
-    margin-right: 8px;      
-    font-size: 20px;       
+.link a:hover,
+.social-links a:hover {
+    color: #00aaff;
 }
+
 .footer-bottom {
     text-align: center;
-    margin-top: 80px;
-    padding-top: 50px;
-    font-size: 15px;
-    color: #04060a;
+    border-top: 1px solid gray;
+    margin-top: 30px;
+    padding-top: 15px;
+}
+
+@media (max-width: 768px) {
+    .footer-box {
+        flex-direction: column;
+    }
 }

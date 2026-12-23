@@ -20,17 +20,17 @@
     </div>
 
     <div class="nav-links">
-        <a href="">Home</a>
-        <a href="">About</a>
-        <a href="">Skills</a>
-        <a href="">Projects</a>
-        <a href="">Contact</a>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
     </div>
 
 </nav>
 <div class="hero">
 
-    <div class="hero-content">
+    <div class="hero-content" id="home">
          <h1 class="form">This is my portfolio page</h1>
         <h1>
             <span><h3>Hi, I'm </h3></span>Ruma<span> Mahato</span>
@@ -47,7 +47,7 @@
         <img src="{% static 'images\0a01de9c-43e0-4cb7-9d26-7e906f6b97fc.png' %}" alt="Ruma" width="460px" height="600px">
     </div>
 </div>
-<section class="about"><br>
+<section class="about" id="about"><br>
     <h2>About Us</h2><br>
     
     <p><i>I have completed my Diploma in Civil Engineering. During my studies, <p>
@@ -68,7 +68,7 @@
         </p>        
     </div>
     <div class="image2">
-    <img src="{% static 'images/image.png' %}" alt="Ruma" width="350px" height="300px">
+    <img src="{% static 'images\f369eebb-029c-401d-a4c3-21b9f163cdb7.png' %}" alt="Ruma" width="350px" height="400px">
     </div>
 </section>
 
@@ -82,7 +82,7 @@
         </p>
     </div>
     <div class="image3">
-       <img src="{% static 'images/8337e065-5690-4a04-99e2-365da4fdd88c.png' %}" alt="Ruma" width="400px" height="300px">
+       <img src="{% static 'images\34243d2b-03e2-48b3-b19f-5f614fd96051.png' %}" alt="Ruma" width="400px" height="500px">
     </div>
 </section>
 <section>
@@ -95,10 +95,10 @@
         </p>
     </div>
     <div class="image4">
-       <img src="{% static 'images/qa-1.jpg' %}" alt="Ruma" width="400px" height="300px">
+       <img src="{% static 'images\a68f8fe5-52d7-40ca-b1ff-5fc4b5a82606.png' %}" alt="Ruma" width="400px" height="500px">
     </div>
 </section>
-<section class="skills-section">
+<section class="skills-section" id="skills">
     <div class="skills-heading">
         <h2>My Skills</h2>
         <p>Here are some skills and technologies I have learned.</p>
@@ -131,7 +131,7 @@
     </div>    
 </section>
 
-<section class="work">
+<section class="work" id="projects">
     <div class="mywork">
         <span>MY WORK</span>
         <h1>My <b>Projects</b></h1>
@@ -207,10 +207,10 @@
     </div>
     </div>    
 </section>
-<section class="section">
+<section class="section" id="contact">
     <form class="registration-box" method="POST"> 
         {% csrf_token %}  
-        <h2>Contact Us</h2>
+        <h4>Contact Us</h4>
         <div class="active">
             <label for="name">Full Name:</label><br>
             <input type="text"id="name" name="uname" class="placeholder1" placeholder="Enter Your Name"required>
@@ -231,7 +231,7 @@
 
             <label for="message">Message</label><br>
             <textarea id="message" name="umessage" class="placeholder2" placeholder="Enter Your Message"required></textarea>
-            <br><br>
+            <br>
             
         </div>
         <button type="submit" class="bottom">
@@ -239,22 +239,23 @@
         </button>
         
     </form><br><br><br><br>
-    <div class="formimg">
-        <img src="{% static 'images\shutterstock_451312615-scaled.jpg' %}" alt="Ruma" width="700px" height="720px">
-    </div>
+    
 </section><br>
 
     <!-- Footer Section Start -->
-   <footer class="footer">
+   
+<footer class="footer">
     <div class="footer-box">
-        <div class="footer-col">
-            <h3>Ruma <span>Mahato</span> 
 
-            <label for="female"><an class="mid">Quick Links</span> <span class="right">Connect Me</span></h3><br><br>
-            <img class="img" src="{% static 'images/WhatsApp Image 2026-08-12 at 2.57.40 PM.jpeg' %}"alt="Developer Workspace"
-                width="40px"height="50px"> Python & Django Developer passionate about <br>
-                building clean, simple, and responsive web applications.<br><br>
-                <h4><i class="fa-sharp fa-solid fa-graduation-cap"></i> Education & Training</h4><br>
+        <div class="footer-col">
+            <h3>Ruma <span>Mahato</span></h3>
+
+            <p>
+                Python & Django Developer passionate about
+                building clean, simple, and responsive web applications.
+            </p>
+
+            <h4>Education & Training</h4>
             <ul class="education">
                 <li>Diploma in Civil Engineering</li>
                 <li>Python & Django Training</li>
@@ -262,31 +263,34 @@
             </ul>
         </div>
 
-        <div class="link">            
-            <a href=""><i class="fa-solid fa-house-chimney"> </i>home</a><br><br>
-            <a href=""><i class="fa-sharp fa-solid fa-circle-info"> </i>About</a><br><br>
-            <a href=""><i class="fa-sharp fa-regular fa-pan-frying"> </i>Skill</a><br><br>
-            <a href=""><i class="fa-duotone fa-light fa-file-chart-column"></i> Project</a><br><br>
-            <a href=""><i class="fa-solid fa-phone"></i>Contact</a><br><br>
-            
+        <div class="link">
+            <h3>Quick Links</h3>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
         </div>
+
         <div class="footer-contact">
-            <p><i class="fa-solid fa-phone"></i> Contact: 9807868627</p>
-            <p><i class="fa-solid fa-envelope"></i> Email: rumamahato918@gmail.com</p>
-            <p><i class="fa-solid fa-location-dot"></i> Location: Dhapagal, Lalitpur</p><br>
+            <h3>Connect Me</h3>
+            <p>Contact: 9807868627</p>
+            <p>Email: rumamahato918@gmail.com</p>
+            <p>Location: Dhapagal, Lalitpur</p>
 
             <div class="social-links">
-                <a href="https://github.com" target="_blank"><i class="fa-brands fa-github"></i> GitHub</a><br>
-                <a href="https://linkedin.com" target="_blank"><i class="fa-brands fa-linkedin"></i> LinkedIn</a>
-
-            </div>
-            <div class="footer-bottom">
-                <p> Design By : 2026 Ruma Mahato. All Rights Reserved.</p>
+                <a href="https://github.com/rumamahato" target="_blank">GitHub</a>
+                <a href="https://linkedin.com" target="_blank">LinkedIn</a>
             </div>
         </div>
-        
+
+    </div>
+
+    <div class="footer-bottom">
+        <p>Designed By: 2026 Ruma Mahato. All Rights Reserved.</p>
     </div>
 </footer>
+
 
 <!-- Footer Section End -->
 
