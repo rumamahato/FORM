@@ -31,11 +31,11 @@ h4{
     font-size: 20px;
 }
 .placeholder1{
-    height:30px;
+    height:40px;
     width: 300px;
 }
 .placeholder2{
-    height:100px;
+    height:50px;
     width: 300px;
 }
 
@@ -646,12 +646,11 @@ h4{
     gap: 40px;
 }
 
-.footer-col,
-.link,
-.footer-contact {
-    flex: 1;
+.footer-contact a {
+    color: white;
+    text-decoration: none;
+    transition: 0.3s;
 }
-
 .footer h3 {
     color: white;
     margin-bottom: 20px;
@@ -664,7 +663,9 @@ h4{
 .footer p {
     line-height: 1.8;
 }
-
+.footer-col h4 {
+    text-align: left;
+}
 .education li {
     margin-bottom: 12px;
 }
