@@ -433,7 +433,7 @@ h4{
     border-radius: 10px;
     margin: auto;
     position: relative;
-    bottom:20px;
+    top:30px;
     right:300px;
     transition: transform 0.3s ease, box-shadow 0.3s ease;
     box-shadow: 0 5px 15px rgba(0,0,0,0.1);
@@ -470,7 +470,7 @@ h4{
     border-radius: 10px;
     margin-left: 660px;
     position: relative;
-    bottom: 620px;
+    bottom: 570px;
     transition: transform 0.3s ease, box-shadow 0.3s ease;
     box-shadow: 0 5px 15px rgba(0,0,0,0.1);
 }
@@ -507,7 +507,7 @@ h4{
     border-radius: 10px;
     margin-left: 1070px;
     position: relative;
-    bottom: 1220px;
+    bottom: 1170px;
     transition: transform 0.3s ease, box-shadow 0.3s ease;
     box-shadow: 0 5px 15px rgba(0,0,0,0.1);
 }
@@ -536,103 +536,99 @@ h4{
     left:90px;
     top:30px;
 }
-.QAP{
+
+/* QA PROJECT SECTION */
+
+.QAP {
     width: 100%;
-    height: 650px;
+    min-height: 650px;
     background-color: #c7b7b7;
     border-radius: 10px;
+    padding: 40px;
 }
 
-.QAPs{
-    position: relative;
-    top:200px;
-    left: 50px;
+.QAPs {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.QAPs h3 {
+    font-size: 28px;
     color: white;
 }
-.QAPs h5{
-    position: relative;
-    top:20px;
+
+.QAPs h5 {
+    font-size: 17px;
     color: black;
+    line-height: 1.7;
+    margin-top: 15px;
 }
-.QApro{
-     width: 400px;
-    height: 580px;
+
+/* Two cards in one row */
+
+.QA-cards {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+.QApro,
+.QApro2 {
+    width: 400px;
+    min-height: 530px;
     background-color: #bb9898;
     border-radius: 10px;
-    position: relative;
-    left:500px;
-    bottom:130px;
+    padding: 15px;
     box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    position: static;
+    transition: transform 0.3s ease;
 }
-.QAproject h3 {
-    position: relative;
-    top:10px;
-   text-align: center;
-   color: white;
+
+.QApro:hover,
+.QApro2:hover {
+    transform: translateY(-10px);
 }
-.QAproject img{
-    position: relative;
-    top:20px;
-}
-.QAproject p {
-    position: relative;
-    left: 20px;
-    top:40px;
+
+.QAproject h3,
+.QAproject2 h3 {
+    text-align: center;
     color: white;
+    margin-bottom: 15px;
 }
-.QAgit{
-    width: 250px;
-    height: 50px;
+
+.QAproject img,
+.QAproject2 img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    display: block;
+}
+
+.QAproject p,
+.QAproject2 p {
+    color: white;
+    padding: 15px 5px;
+    line-height: 1.6;
+}
+
+.QAgit,
+.QAgit2 {
+    width: 200px;
     background-color: #d4abc8;
     border-radius: 20px;
-    padding: 10px;
-    position: relative;
-    left:60px;
-    top:40px;
+    padding: 12px;
     text-align: center;
+    margin: 15px auto;
 }
-.QApro2{
-    width: 400px;
-    height: 580px;
-    background-color: #b38f8f;
-    border-radius: 10px;
-    position: relative;
-    left:500px;
-    bottom:500px;
-    transition: transform 0.3s ease, box-shadow 0.3s ease;
-    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+
+.QAgit a,
+.QAgit2 a {
+    color: black;
+    text-decoration: none;
 }
-.QApro2:hover{
-    transform: translateY(-10px); 
-    box-shadow: 0 15px 30px rgba(37, 99, 235, 0.2);
-}
-.QAproject2 h3 {
-    position: relative;
-    top:10px;
-   text-align: center;
-   color: white;
-}
-.QAproject2 img{
-    position: relative;
-    top:20px;
-}
-.QAproject2 p {
-    position: relative;
-    left: 20px;
-    top:40px;
-    color: white;
-}
-.QAgit2{
-    width: 250px;
-    height: 50px;
-    background-color: #bba0b3;
-    border-radius: 20px;
-    padding: 10px;
-    position: relative;
-    left:60px;
-    top:60px;
-    text-align: center;
-}
+
 
 .footer {
     background: #3b3636;
@@ -694,4 +690,554 @@ h4{
     .footer-box {
         flex-direction: column;
     }
+}
+/* ========================= */
+/* TABLET RESPONSIVE */
+/* ========================= */
+
+@media (max-width: 1024px) {
+
+    /* Navbar */
+    .navbar {
+        padding: 0 25px;
+    }
+
+    .nav-links {
+        gap: 25px;
+    }
+
+    /* Home */
+    .hero {
+        padding: 30px;
+    }
+
+    .hero-content h1 {
+        font-size: 35px;
+    }
+
+    .hero-image img {
+        width: 350px;
+        height: auto;
+    }
+
+    /* About */
+    .about {
+        height: auto;
+        padding: 25px;
+    }
+
+    /* Education */
+    .section5,
+    .section6,
+    .section7 {
+        height: auto;
+        min-height: 350px;
+        padding: 25px;
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        align-items: center;
+    }
+
+    .civil,
+    .django,
+    .QA,
+    #civil,
+    #django,
+    #QA,
+    .image2,
+    .image3,
+    .image4 {
+        position: static;
+    }
+
+    #civil,
+    #django,
+    #QA {
+        font-size: 16px;
+        padding: 10px;
+    }
+
+    .image2 img,
+    .image3 img,
+    .image4 img {
+        max-width: 100%;
+        height: auto;
+    }
+
+    /* Skills */
+    .skills-section {
+        width: 100%;
+        height: auto;
+        padding: 25px;
+    }
+
+    .container,
+    .container2 {
+        width: 45%;
+        height: 400px;
+        position: static;
+        margin: 15px;
+        display: inline-block;
+        vertical-align: top;
+    }
+
+    /* Projects */
+    .work {
+        height: auto;
+        padding: 20px;
+    }
+
+    .momos,
+    .E-Commerce,
+    .crud {
+        width: 30%;
+        height: 550px;
+        position: static;
+        display: inline-block;
+        vertical-align: top;
+        margin: 1%;
+    }
+
+    .momos img,
+    .E-Commerce img,
+    .crud img {
+        width: 100%;
+        height: auto;
+    }
+
+    .momosgit,
+    .ecogit,
+    .crudgit {
+        position: static;
+        margin: 20px auto;
+        max-width: 90%;
+    }
+
+
+/* QA PROJECTS */
+
+.QAP {
+    width: 100%;
+    min-height: 650px;
+    height: auto;
+    background-color: #c7b7b7;
+    border-radius: 10px;
+    padding: 40px 20px;
+}
+
+.QAPs {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.QAPs h3 {
+    font-size: 28px;
+    color: white;
+}
+
+.QAPs h5 {
+    font-size: 16px;
+    color: black;
+    line-height: 1.7;
+    margin-top: 15px;
+}
+
+.QA-cards {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: stretch;
+    gap: 25px;
+}
+
+.QApro,
+.QApro2 {
+    width: 400px;
+    min-width: 0;
+    min-height: 530px;
+    height: auto;
+    background-color: #bb9898;
+    border-radius: 10px;
+    padding: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.QAproject h3,
+.QAproject2 h3 {
+    text-align: center;
+    color: white;
+    margin-bottom: 15px;
+}
+
+.QAproject img,
+.QAproject2 img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    display: block;
+}
+
+.QAproject p,
+.QAproject2 p {
+    color: white;
+    padding: 15px 5px;
+    line-height: 1.6;
+}
+
+.QAgit,
+.QAgit2 {
+    width: 90%;
+    background-color: #d4abc8;
+    border-radius: 20px;
+    padding: 12px;
+    text-align: center;
+    margin: 15px auto;
+}
+
+.QAgit a,
+.QAgit2 a {
+    color: black;
+    text-decoration: none;
+}
+
+
+/* TABLET */
+
+@media (max-width: 1024px) {
+    .QApro,
+    .QApro2 {
+        width: 45%;
+    }
+}
+
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+
+    .QAP {
+        padding: 15px 8px;
+    }
+
+    .QAPs h3 {
+        font-size: 21px;
+    }
+
+    .QAPs h5 {
+        font-size: 12px;
+    }
+
+    .QA-cards {
+        display: flex;
+        flex-direction: row;
+        flex-wrap: nowrap;
+        justify-content: center;
+        align-items: stretch;
+        gap: 8px;
+    }
+
+    .QApro,
+    .QApro2 {
+        flex: 1 1 0;
+        width: 50%;
+        min-width: 0;
+        min-height: 0;
+        height: auto;
+        padding: 7px;
+        margin: 0;
+    }
+
+    .QAproject h3,
+    .QAproject2 h3 {
+        font-size: 14px;
+    }
+
+    .QAproject img,
+    .QAproject2 img {
+        width: 100%;
+        height: 110px;
+        object-fit: cover;
+    }
+
+    .QAproject p,
+    .QAproject2 p {
+        font-size: 11px;
+        padding: 5px 2px;
+        overflow-wrap: anywhere;
+    }
+
+    .QAgit,
+    .QAgit2 {
+        width: 100%;
+        padding: 8px 2px;
+        font-size: 10px;
+    }
+}
+}
+
+/* ========================= */
+/* MOBILE RESPONSIVE */
+/* ========================= */
+
+@media (max-width: 600px) {
+
+    /* Navbar */
+    .navbar {
+        height: auto;
+        padding: 15px;
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    .nav-links {
+        gap: 12px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .nav-links a {
+        font-size: 13px;
+    }
+
+    /* Home */
+    .hero {
+        min-height: auto;
+        padding: 20px;
+    }
+
+    .hero-content {
+        width: 55%;
+    }
+
+    .hero-content h1 {
+        font-size: 22px;
+    }
+
+    .hero-content h2 {
+        font-size: 16px;
+    }
+
+    .hero-content p {
+        font-size: 12px;
+    }
+
+    .hero-image img {
+        width: 100%;
+        height: auto;
+    }
+
+    .hero-buttons {
+        gap: 5px;
+        flex-wrap: wrap;
+    }
+
+    .btn,
+    .btn-outline {
+        padding: 8px;
+        font-size: 11px;
+    }
+
+    /* About */
+    .about {
+        height: auto;
+        padding: 15px;
+        font-size: 14px;
+    }
+
+    /* Education */
+    .section5,
+    .section6,
+    .section7 {
+        min-height: 250px;
+        height: auto;
+        padding: 15px;
+        grid-template-columns: 1fr 1fr;
+        gap: 8px;
+    }
+
+    .civil,
+    .django,
+    .QA {
+        font-size: 15px;
+        padding: 5px;
+    }
+
+    #civil,
+    #django,
+    #QA {
+        font-size: 11px;
+        padding: 5px;
+        text-align: left;
+    }
+
+    .image2 img,
+    .image3 img,
+    .image4 img {
+        width: 100%;
+        height: auto;
+    }
+
+    /* Skills */
+    .skills-section {
+        padding: 10px;
+    }
+
+    .container,
+    .container2 {
+        width: 45%;
+        height: 300px;
+        margin: 1%;
+        padding: 8px;
+    }
+
+    .container h1,
+    .container2 h1 {
+        font-size: 15px;
+    }
+
+    .container p,
+    .container2 p,
+    .ol {
+        font-size: 11px;
+    }
+
+    /* Projects */
+    .work {
+        height: auto;
+        padding: 10px;
+    }
+
+    .momos,
+    .E-Commerce,
+    .crud {
+        width: 31%;
+        height: 420px;
+        margin: 0.5%;
+        padding: 5px;
+    }
+
+    .momos h3,
+    .E-Commerce h3,
+    .crud h3 {
+        font-size: 13px;
+    }
+
+    .momos p,
+    .E-Commerce p,
+    .crud p {
+        font-size: 10px;
+        padding: 5px;
+    }
+
+    .momosgit,
+    .ecogit,
+    .crudgit {
+        width: 95%;
+        font-size: 10px;
+        padding: 8px 2px;
+    }
+
+    /* QA Projects */
+   /* QA PROJECTS - MOBILE RESPONSIVE */
+
+/* QA PROJECTS - MOBILE RESPONSIVE */
+
+@media (max-width: 600px) {
+
+    .QAP {
+        width: 100%;
+        height: auto;
+        padding: 15px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 25px;
+    }
+
+    .QAPs {
+        position: static;
+        width: 100%;
+        font-size: 14px;
+        text-align: left;
+        margin-bottom: 10px;
+    }
+
+    .QAPs h5 {
+        position: static;
+        font-size: 13px;
+    }
+
+    .QApro,
+    .QApro2 {
+        width: 100%;
+        max-width: 400px;
+        height: auto;
+        min-height: 0;
+        position: static;
+        display: block;
+        margin: 0 auto;
+        padding-bottom: 25px;
+    }
+
+    .QAproject h3,
+    .QAproject2 h3 {
+        position: static;
+        text-align: center;
+        padding: 15px;
+        font-size: 20px;
+    }
+
+    .QAproject img,
+    .QAproject2 img {
+        position: static;
+        width: 100%;
+        height: auto;
+        display: block;
+    }
+
+    .QAproject p,
+    .QAproject2 p {
+        position: static;
+        padding: 15px;
+        font-size: 14px;
+        line-height: 1.6;
+    }
+
+    .QAgit,
+    .QAgit2 {
+        width: 80%;
+        max-width: 250px;
+        height: auto;
+        min-height: 45px;
+        position: static;
+        margin: 15px auto;
+        text-align: center;
+        padding: 12px;
+    }
+
+}
+
+    /* Contact */
+    .section {
+        height: auto;
+        padding: 10px;
+    }
+
+    .registration-box {
+        width: 95%;
+        min-height: auto;
+        padding: 10px;
+    }
+
+    .active {
+        padding: 15px;
+        font-size: 14px;
+    }
+
+    .placeholder1,
+    .placeholder2 {
+        width: 100%;
+    }
+
+  
 }

@@ -138,9 +138,7 @@
         <p>Here are some of my real projects and practical work.
         That show my skills and learning journey.</p>
     </div><br>
-    <div class="project">
-        <h3> Python & Django<h3>Projects</h3>
-    </div>
+        
     <div class="momos">
         <h3>Restaurant Application</h3>
         <img src="{% static 'images\images (2).jpg' %}" alt="Ruma" width="400px" height="300px">
@@ -174,39 +172,71 @@
     </div>    
     </div>     
 </section><br>
-<section class="QAP">
+
+<section class="QAP" id="qa-projects">
+
     <div class="QAPs">
-        <h3> Quality Assurance<h3>Projects</h3>
-        <h5>Software QA helps find bugs and <br>make sure websites and applications work properly.<br>
-        I have learned Manual, Automation, API, <br>and Performance Testing using tools like <br>
-        Selenium, Postman, JMeter,</h5>
+        <h3>Quality Assurance Projects</h3>
+        <h5>
+            Software QA helps find bugs and make sure websites
+            and applications work properly.
+            I have learned Manual, Automation, API, and
+            Performance Testing using Selenium, Postman, and JMeter.
+        </h5>
     </div>
-    <div class="QApro">
-    <div class="QAproject">
-        <h3>Automation</h3>
-        <img src="{% static 'images\qa-1.jpg' %}" alt="Ruma" width="400px" height="300px">
-        <p>This is a web automation testing project using<br> Selenium WebDriver,
-            Java, and TestNG. It tests <br>website features and helps 
-            identify bugs to improve software quality.</p><br>
-        <div class="QAgit">
-            <a href="https://github.com/rumamahato/Automation-.git" target="_blank">
-            Automation </a>
+
+    <div class="QA-cards">
+
+        <!-- First Project -->
+        <div class="QApro">
+            <div class="QAproject">
+                <h3>Automation</h3>
+
+                <img src="{% static 'images/qa-1.jpg' %}" alt="Automation">
+
+                <p>
+                    This is a web automation testing project using
+                    Selenium WebDriver, Java, and TestNG. It tests
+                    website features and helps identify bugs to improve
+                    software quality.
+                </p>
+
+                <div class="QAgit">
+                    <a href="https://github.com/rumamahato/Automation-.git"
+                       target="_blank">
+                        Automation
+                    </a>
+                </div>
+            </div>
         </div>
-    </div>
-    <div class="QApro2">
-    <div class="QAproject2">
-        <h3>Automation test</h3>
-        <img src="{% static 'images\Selenium-Automation.png' %}" alt="Ruma" width="400px" height="300px">
-        <p>This project is a Selenium automation testing <br> using Java and TestNG.
-            It tests website features like <br>login, product selection, shopping cart, and checkout.</p><br>
-        <div class="QAgit2">
-            <a href="https://github.com/rumamahato/AutomationTest.git" target="_blank">
-            Automation Test</a>
+
+        <!-- Second Project -->
+        <div class="QApro2">
+            <div class="QAproject2">
+                <h3>Automation Test</h3>
+
+                <img src="{% static 'images/Selenium-Automation.png' %}"
+                     alt="Automation Test">
+
+                <p>
+                    This project is a Selenium automation testing
+                    using Java and TestNG. It tests website features
+                    like login, product selection, shopping cart,
+                    and checkout.
+                </p>
+
+                <div class="QAgit2">
+                    <a href="https://github.com/rumamahato/AutomationTest.git"
+                       target="_blank">
+                        Automation Test
+                    </a>
+                </div>
+            </div>
         </div>
+
     </div>
-    </div>
-    </div>    
 </section>
+
 <section class="section" id="contact">
     <form class="registration-box" method="POST"> 
         {% csrf_token %}  

@@ -132,8 +132,9 @@ MAILERS = {
         'BACKEND': 'django.core.mail.backends.console.EmailBackend',
     },
 }
+
 JAZZMIN_SETTINGS = {
-    "site_title": "Ruma Portfolio",
+    "site_title": "Portfolio",
     "site_header": "Ruma Mahato",
     "site_brand": "Ruma Portfolio",
     "welcome_sign": "Welcome to My Portfolio",
@@ -146,5 +147,49 @@ JAZZMIN_SETTINGS = {
 
     "show_sidebar": True,
     "navigation_expanded": True,
-    "show_ui_builder": False,
+    "show_ui_builder": True,
+
+    "topmenu_links": [
+    {
+        "name": "Ruma Mahato",
+        "url": "admin:index",
+        "permissions": ["auth.view_user"]
+    },
+    {
+        "app": "crudeapp"
+    },
+],
+
 }
+JAZZMIN_UI_TWEAKS = {'actions_below_form': False,
+ 'actions_sticky_top': False,
+ 'body_small_text': False,
+ 'border_radius': 'large',
+ 'brand_small_text': False,
+ 'button_classes': {'danger': 'btn-danger',
+                    'info': 'btn-info',
+                    'primary': 'btn-primary',
+                    'secondary': 'btn-secondary',
+                    'success': 'btn-success',
+                    'warning': 'btn-warning'},
+ 'compact_mode': False,
+ 'default_theme_mode': 'auto',
+ 'font': 'serif',
+ 'footer': 'text-bg-steel',
+ 'footer_fixed': True,
+ 'footer_small_text': False,
+ 'footer_theme': 'auto',
+ 'message_toasts': False,
+ 'message_toasts_position': 'bottom-end',
+ 'navbar': 'text-bg-slate',
+ 'navbar_fixed': False,
+ 'navbar_small_text': False,
+ 'navbar_theme': 'auto',
+ 'no_navbar_border': False,
+ 'primary': 'primary',
+ 'sidebar': 'text-bg-steel',
+ 'sidebar_nav_child_indent': False,
+ 'sidebar_nav_compact_style': False,
+ 'sidebar_nav_small_text': False,
+ 'sidebar_theme': 'auto',
+ 'theme': 'zephyr'}
