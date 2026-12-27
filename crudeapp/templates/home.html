@@ -238,40 +238,95 @@
 </section>
 
 <section class="section" id="contact">
-    <form class="registration-box" method="POST"> 
-        {% csrf_token %}  
-        <h4>Contact Us</h4>
-        <div class="active">
-            <label for="name">Full Name:</label><br>
-            <input type="text"id="name" name="uname" class="placeholder1" placeholder="Enter Your Name"required>
-            <br><br>        
-           
-            <label for="Contact">Contact:</label><br>
-            <input type="tel" id="Contact" name="ucontact" class="placeholder1" placeholder="Enter Your Contact" maxlength="10"
-                required>
-            <br><br>
-            <label for="subject">Subject</label><br>
-            <input id="subject" name="usubject" class="placeholder2"placeholder="Enter Your subject" required></input>
-            <br><br>
 
-            <label for="message">Message</label><br>
-            <textarea id="message" name="umessage" class="placeholder2" placeholder="Enter Your Message"required></textarea>
-            <br><br>
+    <div class="contact-container">
 
-            <label for="question">Your Question</label><br>
-            <textarea id="question" name="uquestion" class="placeholder2"placeholder="Enter Your question" required></textarea>
-            <br><br>
-            
+        <!-- LEFT SIDE: Contact Form -->
+        <form class="registration-box" method="POST">
+            {% csrf_token %}
+
+            <h4>Contact Us</h4>
+
+            <div class="active">
+
+                <label for="name">Full Name:</label><br>
+                <input type="text" id="name" name="uname"
+                    class="placeholder1"
+                    pattern="[A-Z][a-z]+( [A-Z][a-z]+)*"
+                    title="Each name must start with a capital letter."
+                    placeholder="Enter Your Name" required>
+                <br><br>
+
+                <label for="Contact">Contact:</label><br>
+                <input type="tel" id="Contact" name="ucontact"
+                    class="placeholder1"
+                    placeholder="Enter Your Contact"
+                    maxlength="10" minlength="10"
+                    pattern="^9[78][0-9]{8}$" required>
+                <br><br>
+
+                <label for="email">Email:</label><br>
+                <input type="email" id="email" name="uemail"
+                    class="placeholder1"
+                    placeholder="Enter your email" required>
+                <br><br>
+
+                <label for="subject">Subject:</label><br>
+                <input id="subject" name="usubject"
+                    class="placeholder2"
+                    placeholder="Enter Your subject" required>
+                <br><br>
+
+                <label for="message">Message:</label><br>
+                <textarea id="message" name="umessage"
+                    class="placeholder2"
+                    placeholder="Enter Your Message" required></textarea>
+                <br><br>
+
+                <label for="question">Your Question:</label><br>
+                <textarea id="question" name="uquestion"
+                    class="placeholder2"
+                    placeholder="Enter Your question" required></textarea>
+                <br><br>
+
+            </div>
+
+            <button type="submit" class="bottom">Submit</button>
+
+        </form>
+
+        <!-- RIGHT SIDE: Your Replies -->
+        <div class="answer-section">
+
+            <h2>Questions & Answers</h2>
+
+            <p>Here are some questions and replies.</p>
+
+            {% for item in answers %}
+
+                <div class="answer-content">
+
+                    <h4>Question:</h4>
+                    <p>{{ item.question }}</p>
+
+                    <h4>My Reply:</h4>
+                    <p>{{ item.answer }}</p>
+
+                </div>
+
+                <hr>
+
+            {% empty %}
+
+                <p>No replies available yet.</p>
+
+            {% endfor %}
+
         </div>
-        <button type="submit" class="bottom">
-            Submit
-        </button>        
-    </form><br><br><br>
-    
 
-</div>
-    
-</section><br>
+    </div>
+
+</section>
 
     <!-- Footer Section Start -->
    

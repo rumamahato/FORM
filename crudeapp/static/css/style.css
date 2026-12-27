@@ -15,38 +15,123 @@ h4{
     font-size: 30px;
     padding:10px;
 }
-.registration-box {
-    width: 600px;
-    min-height: 700px;
-    background-color: rgb(202, 214, 218);
-    border-radius: 10px;
-    border: 2px solid black;
-    position: relative;
-    left: 50px;
-    top: 90px;
-}
-.active{
-    text-align: left;
-    padding:50px;
-    font-size: 20px;
-}
-.placeholder1{
-    height:40px;
-    width: 300px;
-}
-.placeholder2{
-    height:50px;
-    width: 300px;
+.contact-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 30px;
+    padding: 30px;
+    width: 100%;
+    box-sizing: border-box;
 }
 
-.bottom{
+.registration-box h4 {
+    text-align: center;
+}
+
+.active {
+    text-align: left;
+    padding: 30px;
+    font-size: 20px;
+}
+
+.placeholder1 {
+    height: 40px;
+    width: 100%;
+    max-width: 300px;
+    box-sizing: border-box;
+    border-radius: 10px;
+}
+
+.placeholder2 {
+    height: 50px;
+    width: 100%;
+    max-width: 300px;
+    box-sizing: border-box;
+    border-radius: 10px;
+}
+
+.bottom {
     width: 80px;
     height: 30px;
     background-color: rgba(213, 205, 235, 0.719);
-    border-radius:5px;
-    position: relative;
-    bottom: 40px;
-    left:40px;
+    border-radius: 5px;
+    margin-left: 30px;
+    cursor: pointer;
+}
+/* Right side Answer */
+.answer-section {
+    width: 50%;
+    padding: 20px;
+    box-sizing: border-box;
+    text-align: left;
+}
+
+.answer-section h2 {
+    text-align: left;
+    margin-bottom: 20px;
+}
+
+.answer-section p {
+    text-align: left;
+    line-height: 1.6;
+    overflow-wrap: anywhere;
+}
+
+/* Published Question and Answer Box */
+.answer-content {
+    background-color: rgb(202, 214, 218);
+    border: 1px solid black;
+    padding: 20px;
+    border-radius: 10px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    box-sizing: border-box;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.15);
+}
+
+.answer-content h4 {
+    color: #234b68;
+    margin-bottom: 8px;
+    margin-top: 10px;
+}
+
+.answer-content p {
+    text-align: left;
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+
+/* Mobile responsive */
+@media screen and (max-width: 768px) {
+
+    .contact-container {
+        flex-direction: column;
+        padding: 15px;
+    }
+
+    .registration-box,
+    .answer-section {
+        width: 100%;
+    }
+
+    .active {
+        padding: 15px;
+    }
+
+    .placeholder1,
+    .placeholder2 {
+        max-width: 100%;
+    }
+
+    .answer-section {
+        padding: 15px;
+    }
+
+    .answer-content {
+        width: 100%;
+        padding: 15px;
+    }
 }
 .section-info{
     width: 500px;

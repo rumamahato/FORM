@@ -1,9 +1,15 @@
-
 from django.contrib import admin
 from .models import User
 
-admin.site.register(User)
+@admin.register(User)
+class UserAdmin(admin.ModelAdmin):
 
-admin.site.site_title = "Portfolio"
-admin.site.site_header = "Ruma Mahato"
-admin.site.index_title = "Welcome to my Portfolio Admin Panel"
+    list_display = ('name','contact', 'email', 'subject','message','question','is_published',)
+
+    list_filter = ('is_published',)
+
+    search_fields = ('name','email','contact','subject','message','question',)
+    fields = ('name', 'contact', 'email', 'subject','message','question','answer','is_published',)
+
+def has_add_permission(self, request):
+    return False
