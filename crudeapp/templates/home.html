@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Ruma Mahato</title>
+     <title>Ruma Mahato | Full Stack Developer</title>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
     <link rel="stylesheet"href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
 
@@ -247,51 +247,47 @@
 
             <h4>Contact Us</h4>
 
-            <div class="active">
+            
+<div class="active">
 
-                <label for="name">Full Name:</label><br>
-                <input type="text" id="name" name="uname"
-                    class="placeholder1"
-                    pattern="[A-Z][a-z]+( [A-Z][a-z]+)*"
-                    title="Each name must start with a capital letter."
-                    placeholder="Enter Your Name" required>
-                <br><br>
+    <div class="form-row">
+        <div class="form-group">
+            <label for="name">Full Name:</label>
+            <input type="text" id="name" name="uname"class="placeholder1"pattern="[A-Z][a-z]+( [A-Z][a-z]+)*"
+                title="Each name must start with a capital letter." placeholder="Enter Your Name" required>
+        </div>
 
-                <label for="Contact">Contact:</label><br>
-                <input type="tel" id="Contact" name="ucontact"
-                    class="placeholder1"
-                    placeholder="Enter Your Contact"
-                    maxlength="10" minlength="10"
-                    pattern="^9[78][0-9]{8}$" required>
-                <br><br>
+        <div class="form-group">
+            <label for="Contact">Contact:</label>
+            <input type="tel" id="Contact" name="ucontact" class="placeholder1" placeholder="Enter Your Contact"
+                maxlength="10" minlength="10" pattern="^9[78][0-9]{8}$" required>
+        </div>
+    </div>
 
-                <label for="email">Email:</label><br>
-                <input type="email" id="email" name="uemail"
-                    class="placeholder1"
-                    placeholder="Enter your email" required>
-                <br><br>
+    <div class="form-row">
+        <div class="form-group">
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="uemail"class="placeholder1" placeholder="Enter your email" required>
+        </div>
 
-                <label for="subject">Subject:</label><br>
-                <input id="subject" name="usubject"
-                    class="placeholder2"
-                    placeholder="Enter Your subject" required>
-                <br><br>
+        <div class="form-group">
+            <label for="subject">Subject:</label>
+            <input id="subject" name="usubject" class="placeholder1"placeholder="Enter Your subject" required>
+        </div>
+    </div>
 
-                <label for="message">Message:</label><br>
-                <textarea id="message" name="umessage"
-                    class="placeholder2"
-                    placeholder="Enter Your Message" required></textarea>
-                <br><br>
+    <div class="form-group full-width">
+        <label for="message">Message:</label>
+        <textarea id="message" name="umessage"class="placeholder2"placeholder="Enter Your Message" required></textarea>
+    </div>
 
-                <label for="question">Your Question:</label><br>
-                <textarea id="question" name="uquestion"
-                    class="placeholder2"
-                    placeholder="Enter Your question" required></textarea>
-                <br><br>
+    <div class="form-group full-width">
+        <label for="question">Your Question:</label>
+        <textarea id="question" name="uquestion"class="placeholder2"placeholder="Enter Your question" required></textarea>
+    </div>
 
-            </div>
-
-            <button type="submit" class="bottom">Submit</button>
+</div>
+        <button type="submit" class="bottom">Submit</button>
 
         </form>
 
@@ -308,8 +304,7 @@
 
                     <h4>Question:</h4>
                     <p>{{ item.question }}</p>
-
-                    <h4>My Reply:</h4>
+                    <h4>Answer:</h4>
                     <p>{{ item.answer }}</p>
 
                 </div>
@@ -327,7 +322,7 @@
     </div>
 
 </section>
-
+<a href="https://wa.me/9779807868627"class="whatsapp-float"target="_blank"><i class="fab fa-whatsapp"></i></a>
     <!-- Footer Section Start -->
    
 <footer class="footer">
@@ -375,7 +370,7 @@
     <p>
         Location:
         <a href="https://www.google.com/maps/search/?api=1&query=Dhapagal+Lalitpur+Nepal" target="_blank">
-            Dhapagal, Lalitpur
+            horizon english school, Lalitpur
         </a>
     </p>
             <div class="social-links">
