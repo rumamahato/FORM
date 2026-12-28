@@ -15,12 +15,24 @@ h4{
     font-size: 30px;
     padding:10px;
 }
-
+.contact-btn {
+    display: inline-block;
+    padding: 12px 28px;
+    background-color: rgb(179, 229, 248);
+    color: black;
+    text-decoration: none;
+    position: relative;
+    top:20px;
+    font-size: 16px;
+    font-weight: bold;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.10);
+}
 
 /* Contact Section */
 #contact {
     scroll-margin-top: 100px;
     padding: 40px 20px;
+    height: 700px;
 }
 
 .contact-container {
@@ -38,11 +50,11 @@ h4{
 .registration-box {
     width: 50%;
     padding: 25px;
-    background-color: #f5f7fa;
+    background-color: #f8fafa;
     border: 1px solid #d5dce5;
-    border-radius: 12px;
     box-shadow: 0 3px 12px rgba(0,0,0,0.10);
     box-sizing: border-box;
+    
 }
 
 .registration-box h4 {
@@ -72,7 +84,6 @@ h4{
     max-width: 100%;
     padding: 12px;
     border: 1px solid #b8c4d0;
-    border-radius: 7px;
     box-sizing: border-box;
     font-size: 15px;
     outline: none;
@@ -100,7 +111,6 @@ h4{
     background-color: #234b68;
     color: white;
     border: none;
-    border-radius: 7px;
     margin-left: 10px;
     font-size: 16px;
     cursor: pointer;
@@ -111,62 +121,52 @@ h4{
 .bottom:hover {
     background-color: #162f44;
 }
-
-/* Right Side Questions & Answers */
-.answer-section {
-    width: 50%;
-    padding: 25px;
-    background-color: #f5f7fa;
-    border: 1px solid #d5dce5;
-    border-radius: 12px;
-    box-shadow: 0 3px 12px rgba(0,0,0,0.10);
-    box-sizing: border-box;
-    box-shadow: 0 2px 10px rgba(19, 18, 18, 0.966);
+.contact-details h3 {
+    text-align: center;
+    margin-bottom: 25px;
+    color: #162f44;
 }
 
-.answer-section h2 {
-    text-align: left;
-    font-size: 28px;
-    color: #234b68;
-    margin: 0 0 15px;
-}
-
-.answer-section > p {
-    text-align: left;
-    line-height: 1.7;
-    color: #555;
+.detail-item {
     margin-bottom: 20px;
 }
 
-/* Individual Answer Box */
-.answer-content {
-    background-color: white;
-    border: 1px solid #d5dce5;
-    padding: 18px;
-    border-radius: 9px;
-    margin: 20px 0;
-    box-sizing: border-box;
-    box-shadow: 0 2px 6px rgba(0,0,0,0.07);
+.detail-item h4 {
+    color: #162f44;
+    margin-bottom: 7px;
 }
 
-.answer-content h4 {
-    text-align: left;
-    font-size: 18px;
-    color: #234b68;
-    margin: 10px 0;
-    padding: 0;
+.detail-item p {
+    color: #444;
+    line-height: 1.6;
 }
 
-.answer-content {
-    display: contents;
+.detail-item a {
+    color: #238ee6;
+    text-decoration: none;
+    overflow-wrap: anywhere;
 }
 
-.answer-section hr {
-    border: 0;
-    border-top: 1px solid #d5dce5;
-    margin: 20px 0;
+.detail-item a:hover {
+    text-decoration: underline;
 }
 
+
+/* Mobile and Tablet Responsive */
+@media (max-width: 768px) {
+
+    .contact-container {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .registration-box,
+    .contact-details {
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+}
 /* Tablet and Mobile Responsive */
 @media screen and (max-width: 768px) {
 
@@ -293,7 +293,6 @@ h4{
     width: 500px;
     height:450px;
     background-color: #c5c5cf;
-    border-radius: 10px;
     position: relative;
     bottom:550px;
     left: 800px;
@@ -363,7 +362,6 @@ h4{
     width: 100px;
     height: 50px;
     background-color: rgba(187, 218, 233, 0.986);
-    border-radius:6px;
     position: relative;
     bottom: 40px;
     left:40px;
@@ -377,12 +375,14 @@ h4{
     width: 100%;
     height: 85px;
     background-color: rgb(179, 229, 248);
-    border-radius: 10px;
     display: flex;
     justify-content: space-between;
     align-items: center;
     padding: 0 70px;
     box-shadow: 0 2px 10px rgba(19, 18, 18, 0.966);
+}
+.logo b{
+    color: #bb9898;
 }
 .nav-links {
     display: flex;
@@ -399,13 +399,12 @@ h4{
 }
 .hero {
     width: 100%;
-    min-height: 580px;
+    min-height: 500px;
     display: flex;
     justify-content: space-between;
     align-items: center;
     padding: 50px 100px;
     background-color: #b6c7ee;
-    border-radius: 10px;
     box-sizing: border-box;
 }
 
@@ -478,7 +477,6 @@ h4{
     width: 100%;
     height: 300px;
     background-color: #b6c7ee;
-    border-radius: 50px;
     text-align: center;
     font-size: 20px;
     color:#a38282
@@ -488,86 +486,100 @@ h4{
   font-style: italic; 
   line-height: 1.6;   
 }
+
 .section5{
     width: 100%;
     height: 420px;
     background-color: #b6c7ee;
-    border-radius: 50px;
+}
+#civil h5 span {
+    color: #3905f5;
 }
 .civil{
     text-align: left;
-    padding-left: 50px;
+    padding-left: 120px;
     position: relative;
-    top:20px;
+    top:70px;
 }
 #civil{
-    padding-left: 40px;
+    padding-left: 80px;
     font-size: 20px;
     position: relative;
-    top:40px;
+    top:80px;
+    left:50px;
 }
 .image2{
     text-align: right;
     position: relative;
     right:300px;
-    bottom:160px;
+    bottom:270px;
 }
 .section6{
     width: 100%;
     height: 490px;
     background-color: #b6c7ee;
-    border-radius: 50px;
 }
-
+.training{
+    text-align: center;
+    color:#060607;
+    font-weight: bold;
+    padding: auto;
+}
 .django{
     text-align: right;
     padding-right: 50px;
     position: relative;
-    top :30px;
-    right: 300px;
+    top :50px;
+    right: 650px;
 }
 #django{
-    text-align: right;
+    text-align: left;
     padding-right: 40px;
     font-size: 20px;
     position: relative;
     top :70px;
+    left:700px;
+}
+#django h5 span {
+    color: #3905f5;
 }
 .image3{
     text-align: left;
     position: relative;
     left:40px;
-    bottom:190px;
+    bottom:240px;
 }
 .section7{
     width: 100%;
     height: 470px;
     background-color: #b6c7ee;
-    border-radius: 50px;
 }
 .QA{
     position: relative;
-    top:50px;
+    top:100px;
+    left:100px;
     text-align: left;
     padding-left: 30px;
 }
 #QA{
     padding-left: 40px;
     position: relative;
-    top:50px;
+    top:150px;
     font-size: 20px;
 }
 .image4{
     text-align: right;
     position: relative;
     right:200px;
-    bottom:160px;
+    bottom:210px;
+}
+#QA h5 span {
+    color: #3905f5;
 }
 .skills-section{
     width: 1500px;
-    height: 545px;
+    height: 580px;
     background-color: #b6c7ee;
-    border-radius: 10px;
     position: relative;
     bottom:50px;
 }
@@ -585,7 +597,7 @@ h4{
     text-align: left;
     position: relative;
     left:160px;
-    top:40px;
+    top:60px;
     box-shadow: 0 2px 10px rgba(19, 18, 18, 0.966);
     transition: transform 0.5s ease;
     transform: rotate(0deg);
@@ -596,10 +608,14 @@ h4{
 }
 .container h1{
     text-align: center;
+    position: relative;
+    top: 20px;
     
 }
 .container p {
     text-align: center;
+    position: relative;
+    top: 10px;
     
 }
 .container2{
@@ -609,7 +625,7 @@ h4{
     border-radius: 10px;
     margin: auto;   
     position: relative;
-    bottom:360px;
+    bottom:340px;
     left:280px;
     box-shadow: 0 2px 10px rgba(19, 18, 18, 0.966);
     transition: transform 0.5s ease;
@@ -621,27 +637,33 @@ h4{
 }
 .container2 h1{
     text-align: center;
+    position: relative;
+    top: 20px;
 }
 .container2 p {
     text-align: center;
     font-size: 20px;
+    position: relative;
+    top: 10px;
 }
 .ol {
     width: fit-content;
     margin: auto;
     font-size: 20px;
+    position: relative;
+    top: 20px;
 }
 .section{
     width:100%;
     height:850px;
     background-color: #b6c7ee;
-    border-radius: 10px;
 }
 .work{
     width: 100%;
-    height:830px;
+    height:800px;
     background-color: #b6c7ee;
-    border-radius: 10px;
+    position: relative;
+    bottom: 20px;
 }
 .mywork span{
     color: blue;
@@ -676,7 +698,7 @@ h4{
     margin: auto;
     position: relative;
     top:30px;
-    right:300px;
+    right:450px;
     transition: transform 0.3s ease, box-shadow 0.3s ease;
     box-shadow: 0 5px 15px rgba(0,0,0,0.1);
 }
@@ -713,6 +735,7 @@ h4{
     margin-left: 660px;
     position: relative;
     bottom: 570px;
+    right: 100px;
     transition: transform 0.3s ease, box-shadow 0.3s ease;
     box-shadow: 0 5px 15px rgba(0,0,0,0.1);
 }
@@ -750,6 +773,7 @@ h4{
     margin-left: 1070px;
     position: relative;
     bottom: 1170px;
+    right: 50px;
     transition: transform 0.3s ease, box-shadow 0.3s ease;
     box-shadow: 0 5px 15px rgba(0,0,0,0.1);
 }
@@ -784,9 +808,10 @@ h4{
 .QAP {
     width: 100%;
     min-height: 650px;
-    background-color: #c7b7b7;
-    border-radius: 10px;
+    background-color:  #b6c7ee;
     padding: 40px;
+    position: relative;
+    bottom: 20px;
 }
 
 .QAPs {
@@ -870,12 +895,29 @@ h4{
     color: black;
     text-decoration: none;
 }
-
-
+.whatsapp-float {
+    position: fixed;
+    width: 55px;
+    height: 55px;
+    bottom: 25px;
+    right: 25px;
+    background-color: #25D366;
+    color: white;
+    border-radius: 50%;
+    text-align: center;
+    font-size: 35px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    z-index: 9999;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.3);
+}
 .footer {
     background: #3b3636;
     color: white;
     padding: 40px 50px 15px;
+    border-radius: 10px;
 }
 
 .footer-box {
@@ -1480,24 +1522,10 @@ h4{
     .placeholder2 {
         width: 100%;
     }
+}
 
-  
-}
-.whatsapp-float {
-    position: fixed;
-    width: 55px;
-    height: 55px;
-    bottom: 25px;
-    right: 25px;
-    background-color: #25D366;
-    color: white;
-    border-radius: 50%;
-    text-align: center;
-    font-size: 35px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    text-decoration: none;
-    z-index: 9999;
-    box-shadow: 0 3px 10px rgba(0,0,0,0.3);
-}
+
+
+
+
+

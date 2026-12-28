@@ -5,6 +5,9 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
      <title>Ruma Mahato | Full Stack Developer</title>
+
+    <link rel="icon" type="image/png"
+          href="{% static 'images\f1b3c7e4-655c-4f0b-880f-32819892eafc.png' %}">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
     <link rel="stylesheet"href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
 
@@ -14,9 +17,9 @@
 
 <nav class="navbar">
     <div class="logo">
-        <img class="img" src="{% static 'images\6a5fb693c29e21187b26c63431c58684.jpg' %}"alt="Developer Workspace"
+        <img class="img" src="{% static 'images\f1b3c7e4-655c-4f0b-880f-32819892eafc.png' %}"alt="Developer Workspace"
         width="40px"height="40px">
-        <b>Ruma <span>Mahato</span></b>
+        <b><span>Ruma Mahato - Full Stack Developer</b></span>
     </div>
 
     <div class="nav-links">
@@ -31,7 +34,7 @@
 <div class="hero">
 
     <div class="hero-content" id="home">
-         <h1 class="form">This is my portfolio page</h1>
+        <h2 class="form">Welcome to my personal portfolio</h2>
         <h1>
             <span><h3>Hi, I'm </h3></span>Ruma<span> Mahato</span>
         </h1><br>
@@ -40,6 +43,7 @@
            I enjoy creating websites and learning new things.<p>
            I like coding and building simple projects.
         </p>
+        <a href="#contact" class="contact-btn">Contact Me</a>
                 
     </div>
 
@@ -50,27 +54,40 @@
 <section class="about" id="about"><br>
     <h2>About Us</h2><br>
     
-    <p><i>I have completed my Diploma in Civil Engineering. During my studies, 
-        I developed an interest in technology and decided to explore the IT field.
-        I started learning Python and Django to understand web development.
-        I also learned Software Testing (QA), where I gained knowledge of checking applications
-        and finding errors. My journey has helped me explore different fields, gain new knowledge,
-        and understand how technology works. I am always happy to learn, try new things, and gain practical experience.<i></p><br>
+    <p><i><strong>I'm Ruma Mahato and I'm a Python & Django Developer.</strong><br>
+
+        I have completed my Diploma in Civil Engineering and later developed an interest in the IT field.<p>
+        I started learning Python and Django at Sipalaya and also gained knowledge of Software Testing (QA)
+        through training at TechAxis.<p> I enjoy learning new technologies, exploring new ideas, and improving my skills. 
+        I like turning ideas into real projects through coding.I believe that continuous<p> learning and hard
+        work help me grow, and I always look forward to gaining new knowledge and practical experience in the IT field.<i></p><br>
 
 </section><br>
+
 <section class="section5">
+    <div class="training">
+    <h2>Education</h2>
+</div>
     <h3 class="civil"> Diploma In Civil Engineer </h3><br>
     <div id="civil">
         <p>
             Civil Engineering is about designing, planning, and constructing buildings,<p> roads, bridges, 
             and other structures. <p>I studied Civil Engineering and learned about construction,<p> building design, 
             estimation, and technical drawing.
-        </p>        
+        </p><br>   
+        <h5>
+            Education : <span>Valley College Of Engineering</span> |
+            Koteshwor, Kathmandu | 2023
+        </h5>     
     </div>
     <div class="image2">
     <img src="{% static 'images\f369eebb-029c-401d-a4c3-21b9f163cdb7.png' %}" alt="Ruma" width="350px" height="400px">
     </div>
 </section><br>
+
+<div class="training">
+    <h2>Professional Training</h2>
+</div>    
 
 <section class="section6"><br>
     <h3 class="django"> Django </h3><br>
@@ -79,7 +96,11 @@
             Django is a Python framework used to build websites and web applications. <p>
             I enjoy creating websites, working with databases, designing forms, and developing <p>
             web projects using Python and Django.
-        </p>
+        </p><br>
+        <h5>
+            Training : <span>Sipalaya Info Tech</span> |
+            Balkumari, Lalitpur | Oct 25, 2025 to Jan 12, 2026.
+        </h5>
     </div>
     <div class="image3">
        <img src="{% static 'images\34243d2b-03e2-48b3-b19f-5f614fd96051.png' %}" alt="Ruma" width="400px" height="500px">
@@ -92,7 +113,11 @@
            QA is the process of checking software to make sure it works correctly. <p>
             I have learned manual testing, automation testing, API testing, and bug reporting. <p>
             I enjoy finding problems and helping improve software quality.
-        </p>
+        </p><br>
+        <h5>
+            Training : <span>Tech Axis</span> |
+            Kumaripati, Lalitpur | Sept 5, 2026 to Dec 1, 2026.
+        </h5>
     </div>
     <div class="image4">
        <img src="{% static 'images\a68f8fe5-52d7-40ca-b1ff-5fc4b5a82606.png' %}" alt="Ruma" width="400px" height="500px">
@@ -178,15 +203,12 @@
     <div class="QAPs">
         <h3>Quality Assurance Projects</h3>
         <h5>
-            Software QA helps find bugs and make sure websites
-            and applications work properly.
-            I have learned Manual, Automation, API, and
-            Performance Testing using Selenium, Postman, and JMeter.
+            Software QA helps find bugs and make sure websites and applications work properly.<h5>
+            I have learned Manual, Automation, API, and Performance Testing using Selenium, Postman, and JMeter.
         </h5>
     </div>
 
     <div class="QA-cards">
-
         <!-- First Project -->
         <div class="QApro">
             <div class="QAproject">
@@ -246,7 +268,6 @@
             {% csrf_token %}
 
             <h4>Contact Us</h4>
-
             
 <div class="active">
 
@@ -291,40 +312,56 @@
 
         </form>
 
-        <!-- RIGHT SIDE: Your Replies -->
-        <div class="answer-section">
+        <!-- RIGHT SIDE: Contact Details -->
+        <div class="contact-details">
 
-            <h2>Questions & Answers</h2>
+            <h3>Details</h3>
 
-            <p>Here are some questions and replies.</p>
+            <div class="detail-item">
+                <h5>Name</h5>
+                <p>Ruma Mahato</p>
+            </div>
 
-            {% for item in answers %}
+            <div class="detail-item">
+                <h5>Address</h5>
+                <p>Kabilasi, Sarlahi, Nepal</p>
+            </div>
 
-                <div class="answer-content">
+            <div class="detail-item">
+                <h5>Email</h5>
+                <p>
+                    <a href="mailto : rumamahato918@gmail.com">
+                        rumamahato918@gmail.com
+                    </a>
+                </p>
+            </div>
 
-                    <h4>Question:</h4>
-                    <p>{{ item.question }}</p>
-                    <h4>Answer:</h4>
-                    <p>{{ item.answer }}</p>
+            <div class="detail-item">
+                <h5>Location</h5>
 
-                </div>
+                <iframe
+    src="https://maps.google.com/maps?q=Kabilasi%2C%20Madhesh%20Province%2045800&t=&z=13&ie=UTF8&iwloc=&output=embed"
+    width="100%"
+    height="220"
+    style="border:0;"
+    allowfullscreen
+    loading="lazy"
+    referrerpolicy="no-referrer-when-downgrade">
+</iframe>
 
-                <hr>
-
-            {% empty %}
-
-                <p>No replies available yet.</p>
-
-            {% endfor %}
+            </div>
 
         </div>
 
     </div>
 
+       
+    </div>
+
 </section>
-<a href="https://wa.me/9779807868627"class="whatsapp-float"target="_blank"><i class="fab fa-whatsapp"></i></a>
+    <a href="https://wa.me/9779807868627"class="whatsapp-float"target="_blank"><i class="fab fa-whatsapp"></i></a>
     <!-- Footer Section Start -->
-   
+<br>   
 <footer class="footer">
     <div class="footer-box">
 

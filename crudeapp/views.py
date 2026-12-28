@@ -22,15 +22,6 @@ def home(request):
         )
 
         return redirect('home')
+    return render(request, 'home.html')
 
-    answers = User.objects.filter(
-        is_published=True
-    ).exclude(
-        answer__isnull=True
-    ).exclude(
-        answer__exact=''
-    ).order_by('-id')
-
-    return render(request, 'home.html', {
-        'answers': answers
-    })
+   
