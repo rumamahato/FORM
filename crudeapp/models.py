@@ -9,7 +9,6 @@ class User(models.Model):
     email = models.EmailField(max_length=100)
     question = models.TextField(blank=True, null=True)
     answer = models.TextField(blank=True, null=True)
-    is_published = models.BooleanField(default=False)
     created_at = models.DateTimeField(auto_now_add=True)
 
 
