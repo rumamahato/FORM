@@ -164,68 +164,6 @@ h4{
     border-radius: 10px;
 }
 
-/* Mobile and Tablet Responsive */
-@media (max-width: 768px) {
-
-    .contact-container {
-        grid-template-columns: 1fr;
-        gap: 20px;
-    }
-
-    .registration-box,
-    .contact-details {
-        width: 100%;
-        box-sizing: border-box;
-    }
-
-}
-/* Tablet and Mobile Responsive */
-@media screen and (max-width: 768px) {
-
-    #contact {
-        padding: 20px 10px;
-    }
-
-    .contact-container {
-        flex-direction: column;
-        gap: 25px;
-        padding: 10px;
-    }
-
-    .registration-box,
-    .answer-section {
-        width: 100%;
-        padding: 18px;
-    }
-
-    .registration-box h4,
-    .answer-section h2 {
-        font-size: 24px;
-    }
-
-    .active {
-        padding: 8px;
-        font-size: 16px;
-    }
-
-    .placeholder1,
-    .placeholder2 {
-        width: 100%;
-        max-width: 100%;
-    }
-
-    .bottom {
-        margin-left: 8px;
-    }
-
-    .answer-content {
-        width: 100%;
-        padding: 15px;
-    }
-}
-/* ========================= */
-/* CONTACT FORM ROW DESIGN */
-/* ========================= */
 
 #contact .active {
     width: 100%;
@@ -268,39 +206,7 @@ h4{
     margin: 10px 0 0;
 }
 
-/* Contact Form Mobile Responsive */
 
-@media screen and (max-width: 600px) {
-
-    #contact .contact-container {
-        flex-direction: column;
-        gap: 20px;
-        padding: 0;
-    }
-
-    #contact .registration-box,
-    #contact .answer-section {
-        width: 100%;
-        padding: 15px;
-    }
-
-    #contact .form-row {
-        grid-template-columns: 1fr;
-        gap: 15px;
-    }
-
-    #contact .form-group.full-width {
-        grid-column: 1;
-    }
-
-    #contact .form-group label {
-        font-size: 14px;
-    }
-
-    #contact .bottom {
-        margin-left: 0;
-    }
-}
 .section-info{
     width: 500px;
     height:450px;
@@ -487,7 +393,30 @@ h4{
 .hero-h2{
     text-align: left;
 }
+.education1{
+    text-align: center;
+    font-weight: bold;
+    font-size: 30px;
+    color: rgb(3, 2, 2)
+}
+.about{
+    width: 100%;
+    height: 600px;
+    background-color: #94caf7;
+}
 
+.card-body {
+    padding: 25px;
+}
+.see-line {
+    display: inline-block;
+    margin-left: 30px;
+}
+
+.location {
+    display: inline-block;
+    margin-left: 30px;
+}
 .section6{
     width: 100%;
     height: 490px;
@@ -958,13 +887,13 @@ h4{
         flex-direction: column;
     }
 }
-/* ========================= */
+
+/* ============================= */
 /* TABLET RESPONSIVE */
-/* ========================= */
+/* ============================= */
 
-@media (max-width: 1024px) {
+@media screen and (min-width: 769px) and (max-width: 1024px) {
 
-    /* Navbar */
     .navbar {
         padding: 0 25px;
     }
@@ -973,303 +902,8 @@ h4{
         gap: 25px;
     }
 
-    /* Home */
     .hero {
-        padding: 30px;
-    }
-
-    .hero-content h1 {
-        font-size: 35px;
-    }
-
-    .hero-image img {
-        width: 350px;
-        height: auto;
-    }
-
-    /* About */
-    .about {
-        height: auto;
-        padding: 25px;
-    }
-
-    /* Education */
-    .section5,
-    .section6,
-    .section7 {
-        height: auto;
-        min-height: 350px;
-        padding: 25px;
-        display: grid;
-        grid-template-columns: 1fr 1fr;
-        align-items: center;
-    }
-
-    .civil,
-    .django,
-    .QA,
-    #civil,
-    #django,
-    #QA,
-    .image2,
-    .image3,
-    .image4 {
-        position: static;
-    }
-
-    #civil,
-    #django,
-    #QA {
-        font-size: 16px;
-        padding: 10px;
-    }
-
-    .image2 img,
-    .image3 img,
-    .image4 img {
-        max-width: 100%;
-        height: auto;
-    }
-
-    /* Skills */
-    .skills-section {
-        width: 100%;
-        height: auto;
-        padding: 25px;
-    }
-
-    .container,
-    .container2 {
-        width: 45%;
-        height: 400px;
-        position: static;
-        margin: 15px;
-        display: inline-block;
-        vertical-align: top;
-    }
-
-    /* Projects */
-    .work {
-        height: auto;
-        padding: 20px;
-    }
-
-    .momos,
-    .E-Commerce,
-    .crud {
-        width: 30%;
-        height: 550px;
-        position: static;
-        display: inline-block;
-        vertical-align: top;
-        margin: 1%;
-    }
-
-    .momos img,
-    .E-Commerce img,
-    .crud img {
-        width: 100%;
-        height: auto;
-    }
-
-    .momosgit,
-    .ecogit,
-    .crudgit {
-        position: static;
-        margin: 20px auto;
-        max-width: 90%;
-    }
-
-
-/* QA PROJECTS */
-
-.QAP {
-    width: 100%;
-    min-height: 650px;
-    height: auto;
-    background-color: #c7b7b7;
-    border-radius: 10px;
-    padding: 40px 20px;
-}
-
-.QAPs {
-    text-align: center;
-    margin-bottom: 35px;
-}
-
-.QAPs h3 {
-    font-size: 28px;
-    color: white;
-}
-
-.QAPs h5 {
-    font-size: 16px;
-    color: black;
-    line-height: 1.7;
-    margin-top: 15px;
-}
-
-.QA-cards {
-    display: flex;
-    flex-direction: row;
-    justify-content: center;
-    align-items: stretch;
-    gap: 25px;
-}
-
-.QApro,
-.QApro2 {
-    width: 400px;
-    min-width: 0;
-    min-height: 530px;
-    height: auto;
-    background-color: #bb9898;
-    border-radius: 10px;
-    padding: 15px;
-    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
-}
-
-.QAproject h3,
-.QAproject2 h3 {
-    text-align: center;
-    color: white;
-    margin-bottom: 15px;
-}
-
-.QAproject img,
-.QAproject2 img {
-    width: 100%;
-    height: 230px;
-    object-fit: cover;
-    display: block;
-}
-
-.QAproject p,
-.QAproject2 p {
-    color: white;
-    padding: 15px 5px;
-    line-height: 1.6;
-}
-
-.QAgit,
-.QAgit2 {
-    width: 90%;
-    background-color: #d4abc8;
-    border-radius: 20px;
-    padding: 12px;
-    text-align: center;
-    margin: 15px auto;
-}
-
-.QAgit a,
-.QAgit2 a {
-    color: black;
-    text-decoration: none;
-}
-
-
-/* TABLET */
-
-@media (max-width: 1024px) {
-    .QApro,
-    .QApro2 {
-        width: 45%;
-    }
-}
-
-
-/* MOBILE */
-
-@media (max-width: 600px) {
-
-    .QAP {
-        padding: 15px 8px;
-    }
-
-    .QAPs h3 {
-        font-size: 21px;
-    }
-
-    .QAPs h5 {
-        font-size: 12px;
-    }
-
-    .QA-cards {
-        display: flex;
-        flex-direction: row;
-        flex-wrap: nowrap;
-        justify-content: center;
-        align-items: stretch;
-        gap: 8px;
-    }
-
-    .QApro,
-    .QApro2 {
-        flex: 1 1 0;
-        width: 50%;
-        min-width: 0;
-        min-height: 0;
-        height: auto;
-        padding: 7px;
-        margin: 0;
-    }
-
-    .QAproject h3,
-    .QAproject2 h3 {
-        font-size: 14px;
-    }
-
-    .QAproject img,
-    .QAproject2 img {
-        width: 100%;
-        height: 110px;
-        object-fit: cover;
-    }
-
-    .QAproject p,
-    .QAproject2 p {
-        font-size: 11px;
-        padding: 5px 2px;
-        overflow-wrap: anywhere;
-    }
-
-    .QAgit,
-    .QAgit2 {
-        width: 100%;
-        padding: 8px 2px;
-        font-size: 10px;
-    }
-}
-}
-
-/* ========================= */
-/* MOBILE RESPONSIVE */
-/* ========================= */
-
-@media (max-width: 600px) {
-
-    /* Navbar */
-    .navbar {
-        height: auto;
-        padding: 15px;
-        flex-wrap: wrap;
-        gap: 10px;
-    }
-
-    .nav-links {
-        gap: 12px;
-        flex-wrap: wrap;
-        justify-content: center;
-    }
-
-    .nav-links a {
-        font-size: 13px;
-    }
-
-    /* Home */
-    .hero {
-        min-height: auto;
-        padding: 20px;
+        padding: 40px;
     }
 
     .hero-content {
@@ -1277,238 +911,433 @@ h4{
     }
 
     .hero-content h1 {
-        font-size: 22px;
+        font-size: 35px;
     }
 
-    .hero-content h2 {
-        font-size: 16px;
+    .hero-image {
+        right: 0;
     }
 
-    .hero-content p {
-        font-size: 12px;
-    }
-
-    .hero-image img {
-        width: 100%;
-        height: auto;
-    }
-
-    .hero-buttons {
-        gap: 5px;
-        flex-wrap: wrap;
-    }
-
-    .btn,
-    .btn-outline {
-        padding: 8px;
-        font-size: 11px;
-    }
-
-    /* About */
     .about {
         height: auto;
-        padding: 15px;
-        font-size: 14px;
+        min-height: 600px;
     }
 
-    /* Education */
-    .section5,
     .section6,
     .section7 {
-        min-height: 250px;
         height: auto;
-        padding: 15px;
-        grid-template-columns: 1fr 1fr;
-        gap: 8px;
+        min-height: 490px;
+        padding: 30px;
     }
 
-    .civil,
-    .django,
-    .QA {
-        font-size: 15px;
-        padding: 5px;
-    }
-
-    #civil,
-    #django,
-    #QA {
-        font-size: 11px;
-        padding: 5px;
-        text-align: left;
-    }
-
-    .image2 img,
-    .image3 img,
-    .image4 img {
+    .skills-section {
         width: 100%;
         height: auto;
-    }
-
-    /* Skills */
-    .skills-section {
-        padding: 10px;
+        padding: 30px 0;
     }
 
     .container,
     .container2 {
-        width: 45%;
-        height: 300px;
-        margin: 1%;
-        padding: 8px;
+        width: 42%;
+        margin: 30px 2%;
+        left: auto;
+        top: auto;
+        bottom: auto;
+        display: inline-block;
+        vertical-align: top;
     }
 
-    .container h1,
-    .container2 h1 {
-        font-size: 15px;
-    }
-
-    .container p,
-    .container2 p,
-    .ol {
-        font-size: 11px;
-    }
-
-    /* Projects */
+    .section,
     .work {
+        width: 100%;
         height: auto;
-        padding: 10px;
+        padding: 30px 0;
     }
 
     .momos,
     .E-Commerce,
     .crud {
-        width: 31%;
-        height: 420px;
-        margin: 0.5%;
-        padding: 5px;
+        width: 30%;
+        height: auto;
+        min-height: 600px;
+        margin: 20px 1%;
+        display: inline-block;
+        position: static;
+        vertical-align: top;
     }
 
-    .momos h3,
-    .E-Commerce h3,
-    .crud h3 {
-        font-size: 13px;
+    .QAP {
+        padding: 30px 15px;
     }
 
-    .momos p,
-    .E-Commerce p,
-    .crud p {
-        font-size: 10px;
-        padding: 5px;
+    .contact-container {
+        gap: 20px;
+    }
+
+    .registration-box {
+        width: 50%;
+    }
+
+    .contact-info {
+        width: 50%;
+        padding: 15px;
+    }
+
+    .contact-box {
+        width: 100%;
+    }
+}
+
+
+/* ============================= */
+/* MOBILE RESPONSIVE */
+/* ============================= */
+
+@media screen and (max-width: 768px) {
+
+    html,
+    body {
+        width: 100%;
+        overflow-x: hidden;
+    }
+
+    section {
+        width: 100%;
+        box-sizing: border-box;
+        height: auto !important;
+        min-height: auto;
+        padding: 30px 15px;
+    }
+
+    /* NAVBAR */
+
+    .navbar {
+        width: 100%;
+        height: auto;
+        min-height: 70px;
+        padding: 15px;
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .nav-links {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .nav-links a {
+        font-size: 14px;
+    }
+
+    /* HERO */
+
+    .hero {
+        width: 100%;
+        min-height: auto;
+        padding: 35px 20px;
+        flex-direction: column;
+        text-align: center;
+        gap: 30px;
+    }
+
+    .hero-content {
+        width: 100%;
+    }
+
+    .hero-content h1 {
+        font-size: 30px;
+    }
+
+    .hero-content h2 {
+        font-size: 22px;
+    }
+
+    .hero-content p {
+        font-size: 15px;
+    }
+
+    .hero-buttons {
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    .hero-image {
+        position: static;
+        right: auto;
+        bottom: auto;
+    }
+
+    .hero-image img {
+        max-width: 100%;
+        height: auto;
+    }
+
+    /* ABOUT */
+
+    .about {
+        width: 100%;
+        height: auto;
+        padding: 30px 15px;
+    }
+
+    /* EDUCATION */
+
+    .education1 {
+        font-size: 26px;
+    }
+
+    .card {
+        width: 100%;
+        max-width: 350px;
+        margin: 15px auto;
+        height: auto;
+    }
+
+    .see-line,
+    .location {
+        margin-left: 0;
+    }
+
+    /* TRAINING */
+
+    .section6,
+    .section7 {
+        width: 100%;
+        height: auto;
+        padding: 30px 15px;
+    }
+
+    .django,
+    #django,
+    .image3,
+    .QA,
+    #QA,
+    .image4 {
+        position: static;
+        left: auto;
+        right: auto;
+        top: auto;
+        bottom: auto;
+        text-align: center;
+        padding: 15px;
+    }
+
+    .image3 img,
+    .image4 img {
+        max-width: 100%;
+        height: auto;
+    }
+
+    /* SKILLS */
+
+    .skills-section {
+        width: 100%;
+        height: auto;
+        position: static;
+        padding: 30px 15px;
+    }
+
+    .container,
+    .container2 {
+        width: 100%;
+        max-width: 500px;
+        height: auto;
+        min-height: 350px;
+        margin: 25px auto;
+        position: static;
+        left: auto;
+        top: auto;
+        bottom: auto;
+        transform: none;
+    }
+
+    .container:hover,
+    .container2:hover {
+        transform: translateY(-5px);
+    }
+
+    /* PROJECTS */
+
+    .section,
+    .work {
+        width: 100%;
+        height: auto;
+        position: static;
+        padding: 30px 15px;
+    }
+
+    .momos,
+    .E-Commerce,
+    .crud {
+        width: 100%;
+        max-width: 400px;
+        height: auto;
+        min-height: 500px;
+        margin: 25px auto;
+        position: static;
     }
 
     .momosgit,
     .ecogit,
     .crudgit {
-        width: 95%;
-        font-size: 10px;
-        padding: 8px 2px;
+        position: static;
+        margin: 20px auto;
     }
 
-    /* QA Projects */
-   /* QA PROJECTS - MOBILE RESPONSIVE */
-
-/* QA PROJECTS - MOBILE RESPONSIVE */
-
-@media (max-width: 600px) {
+    /* QA PROJECTS */
 
     .QAP {
         width: 100%;
         height: auto;
-        padding: 15px;
-        display: flex;
+        padding: 30px 15px;
+        position: static;
+    }
+
+    .QA-cards {
         flex-direction: column;
         align-items: center;
         gap: 25px;
-    }
-
-    .QAPs {
-        position: static;
-        width: 100%;
-        font-size: 14px;
-        text-align: left;
-        margin-bottom: 10px;
-    }
-
-    .QAPs h5 {
-        position: static;
-        font-size: 13px;
     }
 
     .QApro,
     .QApro2 {
         width: 100%;
         max-width: 400px;
-        height: auto;
-        min-height: 0;
-        position: static;
-        display: block;
-        margin: 0 auto;
-        padding-bottom: 25px;
+        min-height: auto;
     }
 
-    .QAproject h3,
-    .QAproject2 h3 {
-        position: static;
-        text-align: center;
-        padding: 15px;
-        font-size: 20px;
-    }
+    /* CONTACT */
 
-    .QAproject img,
-    .QAproject2 img {
-        position: static;
+    #contact {
         width: 100%;
         height: auto;
-        display: block;
+        padding: 30px 15px;
     }
 
-    .QAproject p,
-    .QAproject2 p {
-        position: static;
-        padding: 15px;
-        font-size: 14px;
-        line-height: 1.6;
-    }
-
-    .QAgit,
-    .QAgit2 {
-        width: 80%;
-        max-width: 250px;
-        height: auto;
-        min-height: 45px;
-        position: static;
-        margin: 15px auto;
-        text-align: center;
-        padding: 12px;
-    }
-
-}
-
-    /* Contact */
-    .section {
-        height: auto;
-        padding: 10px;
+    .contact-container {
+        flex-direction: column;
+        gap: 25px;
     }
 
     .registration-box {
-        width: 95%;
-        min-height: auto;
-        padding: 10px;
-    }
-
-    .active {
-        padding: 15px;
-        font-size: 14px;
-    }
-
-    .placeholder1,
-    .placeholder2 {
         width: 100%;
+        padding: 15px;
     }
+
+    #contact .form-row {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .contact-info {
+        width: 100%;
+        padding: 15px;
+    }
+
+    .contact-box {
+        width: 100%;
+        height: auto;
+    }
+
+    .section-info {
+        width: 100%;
+        height: auto;
+        position: static;
+    }
+
+    .detail-item {
+        left: 0;
+    }
+
+    .detail-item iframe {
+        width: 100%;
+        max-width: 100%;
+        position: static;
+    }
+
+    /* FOOTER */
+
+    .footer {
+        padding: 30px 20px;
+    }
+
+    .footer-box {
+        flex-direction: column;
+        gap: 25px;
+    }
+
 }
 
 
+/* ============================= */
+/* SMALL IPHONE */
+/* ============================= */
 
+@media screen and (max-width: 480px) {
 
+    .navbar {
+        padding: 12px 10px;
+    }
 
+    .nav-links {
+        gap: 10px;
+    }
 
+    .nav-links a {
+        font-size: 12px;
+    }
+
+    .hero-content h1 {
+        font-size: 25px;
+    }
+
+    .hero-content h2 {
+        font-size: 19px;
+    }
+
+    .hero-content p {
+        font-size: 14px;
+    }
+
+    h4 {
+        font-size: 23px;
+    }
+
+    .education1 {
+        font-size: 24px;
+    }
+
+    .card-body {
+        padding: 15px;
+    }
+
+    .container,
+    .container2 {
+        padding: 15px;
+    }
+
+    .momos,
+    .E-Commerce,
+    .crud {
+        padding: 15px;
+    }
+
+    .QAPs h3 {
+        font-size: 23px;
+    }
+
+    .registration-box h4 {
+        font-size: 23px;
+    }
+
+    .whatsapp-float {
+        width: 48px;
+        height: 48px;
+        right: 15px;
+        bottom: 15px;
+        font-size: 28px;
+    }
+
+}
