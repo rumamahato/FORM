@@ -4,13 +4,13 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-     <title>Ruma Mahato | Full Stack Developer</title>
-
+    <title>Ruma Mahato | Full Stack Developer</title>
+    
     <link rel="icon" type="image/png"
           href="{% static 'images\f1b3c7e4-655c-4f0b-880f-32819892eafc.png' %}">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
     <link rel="stylesheet"href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
-
+    <link rel="stylesheet"href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css">
     <link href="{% static 'css/style.css' %}" rel="stylesheet">
 </head>
 <body>
@@ -29,107 +29,194 @@
         <a href="#contact">Contact</a>
     </div>
 </nav>
-<div class="hero">
-    <div class="hero-content" id="home">
-        <h2 class="form">Welcome to my personal portfolio</h2>
-        <h1>
-            <span><h3>Hi, I'm </h3></span>Ruma<span> Mahato</span>
-        </h1><br>
-        <h2 class="hero-h2">Python & Django Developer</h2><br>
+<div class="hero" id="home">
+
+    <div class="hero-content">
+
+        <span class="hero-label">WELCOME TO MY PORTFOLIO</span>
+
+        <h1>Hello, I'm <span>Ruma Mahato</span></h1>
+
+        <h2>Full Stack Developer</h2>
+
         <p>
-           I enjoy creating websites and learning new things.<p>
-           I like coding and building simple projects.
+            I enjoy creating websites and turning ideas into
+            functional web projects. I have learned Python,
+            Django, HTML, CSS, and JavaScript. I am always
+            interested in learning new technologies and
+            improving my development skills.
         </p>
-        <a href="#contact" class="contact-btn">Contact Me</a>
-                
+                <div class="hero-buttons">
+            <a href="#contact" class="btn">Contact Me ↗</a>
+            <a href="#about" class="btn-outline">About Me</a>
+        </div>
+
     </div>
+
     <div class="hero-image">
-        <img src="{% static 'images\0a01de9c-43e0-4cb7-9d26-7e906f6b97fc.png' %}" alt="Ruma" width="460px" height="600px">
+
+        <div class="image-decoration"></div>
+
+        <img src="{% static 'images\0a01de9c-43e0-4cb7-9d26-7e906f6b97fc.png' %}"
+             alt="Ruma Mahato">
+
+        <div class="image-caption">
+            <strong>Ruma Mahato</strong>
+            <span>Full Stack Developer</span>
+        </div>
+
     </div>
-</div><br>
+
+</div>
 
 <section class="about" id="about">
-<div class="card text-center">
-  <div class="card-header">
-    <h2>About Us</h2><br>
-  </div><br>
-  <div class="card-body">
-    <p class="card-text"><p><i><strong>I'm Ruma Mahato and I'm a Python & Django Developer.</strong><br><br>
 
-        I have completed my Diploma in Civil Engineering and later developed an interest in the IT field.<p>
-        I started learning Python and Django at Sipalaya and also gained knowledge of Software Testing (QA)
-        through training at TechAxis.<p> I enjoy learning new technologies, exploring new ideas, and improving my skills. 
-        I like turning ideas into real projects through coding.I believe that continuous<p> learning and hard
-        work help me grow, and I always look forward to gaining new knowledge and practical experience in the IT field.<i></p></p>
-  </div>
+    <div class="about-top">
+
+        <div class="about-left">
+
+            <span class="about-label">GET TO KNOW ME</span>
+
+            <h2>About <span>Me.</span></h2>
+
+            <h3>Hello! I'm Ruma Mahato</h3><br>
+            <p>
+                I have completed my Diploma in Civil Engineering
+                and later developed an interest in the IT field.
+                I started learning Python and Django at Sipalaya
+                and also gained knowledge of Software Testing (QA).
+                I enjoy exploring new technologies, building projects
+                and continuously improving my technical skills.
+            </p>
+        </div>
+    </div>
+    <div class="education-section">
+
+        <span class="about-label">MY JOURNEY</span>
+        <h2>Education Journey.</h2>
+
+        <div class="education-timeline">
+
+            <div class="education-item">
+
+                <div class="education-dot">01</div>
+
+                <div class="education-info">
+                    <span class="edu-year">SEE</span>
+                    <h3>Jugal Secondary School</h3>
+                    <p>Secondary Education</p>
+                    <small>Dhapakhel, Lalitpur</small>
+                </div>
+
+            </div>
+            <div class="education-item">
+
+                <div class="education-dot">02</div>
+
+                <div class="education-info">
+                    <span class="edu-year">2023</span>
+                    <h3>Valley College Of Engineering</h3>
+                    <p>Diploma In Civil Engineering</p>
+                    <small>Koteshwor, Kathmandu</small>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+<!-- Professional Training -->
+
+<div class="education-section training-section">
+
+    <span class="about-label">MY LEARNING EXPERIENCE</span>
+
+    <h2>Professional <span>Training.</span></h2>
+
+    <div class="training-container">
+
+        <div class="training-content">
+
+            <h3>Django Development</h3>
+
+            <p>
+                Django is a Python framework used to build websites
+                and web applications. I enjoy creating websites,
+                working with databases, designing forms, and
+                developing web projects using Python and Django.
+            </p>
+
+            <div class="training-skills">
+                <span>Python</span>
+                <span>Django</span>
+                <span>HTML & CSS</span>
+                <span>Database</span>
+            </div>
+
+            <div class="training-details">
+
+                <p><strong>Training:</strong> Sipalaya Info Tech</p>
+
+                <p><strong>Location:</strong> Balkumari, Lalitpur</p>
+
+                <p><strong>Duration:</strong> Oct 25, 2025 to Jan 12, 2026</p>
+
+            </div>
+
+        </div>
+
+        <div class="training-image">
+            <img src="{% static 'images\34243d2b-03e2-48b3-b19f-5f614fd96051.png' %}"
+                 alt="Ruma Mahato">
+        </div>
+
+    </div>
+
 </div>
+<!-- QA Training -->
 
-<div class="education1">Education</div><br>
-<div class="row">
-  <div class="sm:col-6 mb-3 sm:mb-0">
-    <div class="card">
-      <div class="card-body">
-        <h4 class="card-title">Jugal Scool</h4>
-        <h5>
-            <span class="see-line">Education : SEE </span>
+<div class="qa-container">
 
-            <br><br>
-            <span class="location">Dhapakhel, Lalitpur</span>
-        </h5>    
-      </div>
+    <div class="qa-image">
+        <img src="{% static 'images\a68f8fe5-52d7-40ca-b1ff-5fc4b5a82606.png' %}"
+             alt="Ruma Mahato QA Training">
     </div>
-  </div>
-  <div class="sm:col-6">
-    <div class="card">
-      <div class="card-body">
-        <h4 class="card-title">Valley College Of Engineering</h4>
-        <h5>
-            Education : <span>Diploma In Civil Engineer</span> <br><br>
-            Koteshwor, Kathmandu | 2023
-        </h5>    
-      </div>
-    </div>
-  </div>
-</div>
-</section><br>
 
-<section class="section6"><br>
-    <div class="training">
-    <h2>Professional Training</h2>
-    </div> 
-    <h3 class="django"> Django </h3><br>
-    <div id="django">
+    <div class="qa-content">
+        <h3>Software Testing (QA)</h3>
+
         <p>
-            Django is a Python framework used to build websites and web applications. <p>
-            I enjoy creating websites, working with databases, designing forms, and developing <p>
-            web projects using Python and Django.
-        </p><br>
-        <h5>
-            Training : <span>Sipalaya Info Tech</span> |
-            Balkumari, Lalitpur | Oct 25, 2025 to Jan 12, 2026.
-        </h5>
+            Software Testing is the process of checking software
+            applications to identify bugs and ensure quality.
+            I have learned manual testing, automation testing,
+            API testing, test case writing, and bug reporting.
+        </p>
+
+        <div class="qa-skills">
+            <span>Manual Testing</span>
+            <span>Selenium</span>
+            <span>TestNG</span>
+            <span>Postman</span>
+            <span>JMeter</span>
+            <span>Bug Reporting</span>
+        </div>
+
+        <div class="qa-details">
+
+            <p><strong>Training:</strong> Vividify Solution Pvt. Ltd.</p>
+
+            <p><strong>Location:</strong> Kupondole, Lalitpur</p>
+
+            <p><strong>Field:</strong> Software Testing (QA)</p>
+
+        </div>
+
     </div>
-    <div class="image3">
-       <img src="{% static 'images\34243d2b-03e2-48b3-b19f-5f614fd96051.png' %}" alt="Ruma" width="400px" height="500px">
-    </div>
-</section><br>
-<section class="section7">
-    <h3 class="QA"> Quality Assurance </h3>
-    <div id="QA">
-        <p>
-           QA is the process of checking software to make sure it works correctly. <p>
-            I have learned manual testing, automation testing, API testing, and bug reporting. <p>
-            I enjoy finding problems and helping improve software quality.
-        </p><br>
-        <h5>
-            Training : <span>Tech Axis</span> |
-            Kumaripati, Lalitpur | Sept 5, 2026 to Dec 1, 2026.
-        </h5>
-    </div>
-    <div class="image4">
-       <img src="{% static 'images\a68f8fe5-52d7-40ca-b1ff-5fc4b5a82606.png' %}" alt="Ruma" width="400px" height="500px">
-    </div>
-</section><br><br><br>
+
+</div><br><br>
+
 <section class="skills-section" id="skills">
     <div class="skills-heading">
         <h2>My Skills</h2>
@@ -170,10 +257,10 @@
     <div class="mywork">
         <span>MY WORK</span>
         <h1>My <b>Projects</b></h1>
-        <p>
+        <h5>
             Here are some of my practical projects that show
             my skills and learning journey.
-        </p>
+        </h5>
     </div>
 
     <div class="project-cards">
@@ -234,7 +321,7 @@
 
         <!-- CRUD Project -->
         <div class="project-card">
-            <img src="{% static 'images/3cd6cff7e80f0ce830831ee8f5fd3421404f7bd9-1600x900_9qq4h.webp' %}"
+            <img src="{% static 'images\images (1).png' %}"
                  alt="CRUD Project">
 
             <div class="project-content">
@@ -249,10 +336,67 @@
                 <div class="project-tech">
                     <span>Python</span>
                     <span>Django</span>
-                    <span>SQLite</span>
+                    <span>HTML/CSS</span>
                 </div>
 
                 <a href="https://github.com/rumamahato/crude.git"
+                   target="_blank" rel="noopener noreferrer">
+                    View on GitHub
+                </a>
+            </div>
+        </div>
+
+         <!-- Hospital Management -->
+        <div class="project-card">
+            <img src="{% static 'images\HIMS7.webp' %}"
+                 alt="Hospital Management Project">
+
+            <div class="project-content">
+                <h3>Hospital Management</h3>
+
+                <p>
+                    A web-based application developed using Python and Django to manage patients,
+                    doctors, appointments, and hospital records efficiently.
+                </p>
+
+                <div class="project-tech">
+                    <span>Python</span>
+                    <span>Django</span>
+                    <span>HTML/CSS</span>
+                    <span>Bootstrap</span>
+
+                </div>
+
+                <a href="https://github.com/rumamahato/hospital-management.git"
+                   target="_blank" rel="noopener noreferrer">
+                    View on GitHub
+                </a>
+            </div>
+        </div>
+
+        <!-- Resume -->
+        <div class="project-card">
+            <img src="{% static 'images\shutterstock_451312615-scaled.jpg' %}"
+                 alt="Resume Project">
+
+            <div class="project-content">
+                <h3>Resume</h3>
+
+                <p>
+                    A responsive Resume Website developed using HTML, CSS, and JavaScript.
+                    It showcases personal information, education, skills, and professional 
+                    experience in an organized way.
+                </p>
+
+                <div class="project-tech">
+                    <span>Python</span>
+                    <span>Django</span>
+                    <span>HTML/CSS</span>
+                    <span>Bootstrap</span>
+
+                </div>
+
+                <a href="https://github.com/rumamahato/Resume.git"
                    target="_blank" rel="noopener noreferrer">
                     View on GitHub
                 </a>
