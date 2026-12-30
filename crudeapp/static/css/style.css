@@ -561,252 +561,242 @@ h4{
     height:850px;
     background-color: #b6c7ee;
 }
-.work{
-    width: 100%;
-    height:800px;
-    background-color: #b6c7ee;
-    position: relative;
-    bottom: 20px;
-}
-.mywork span{
-    color: blue;
-    font-size: 20px;
-    font-weight: bolder;
-    position: relative;
-    top:20px;
-}
-.mywork{
-    text-align: center;
-}
-.mywork h1 { 
-    position: relative;
-    top:20px;
-}
-.mywork p {
-    font-size: 20px;
-    position: relative;
-    top:20px;
-}
-.project h3{
-    font-weight:bold;
-    position: relative;
-    left:15px;
-    top:200px;
-}
-.momos{
-    width: 400px;
-    height: 600px;
-    background-color: #a5a5bd;
-    border-radius: 10px;
-    margin: auto;
-    position: relative;
-    top:30px;
-    right:450px;
-    transition: transform 0.3s ease, box-shadow 0.3s ease;
-    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
-}
-.momos:hover{
-    transform: translateY(-10px);
-    box-shadow: 0 15px 30px rgba(37, 99, 235, 0.2);
-}
-.momos h3 {
-    text-align: center;
-    color:white;
-    padding: 10px;
-}
-.momos p {
-    color:white;
-    padding: 10px;
 
-}
-.momosgit{
-    width: 200px;
-    height: 50px;
-    background-color: #d8bbcf;
-    border-radius: 20px;
-    padding: 10px;
-    text-align: center;
-    position: relative;
-    left:90px;
-    top:30px;
-}
-.E-Commerce{
-    width: 400px;
-    height: 600px;
-    background-color: #a5a5bd;
-    border-radius: 10px;
-    margin-left: 660px;
-    position: relative;
-    bottom: 570px;
-    right: 100px;
-    transition: transform 0.3s ease, box-shadow 0.3s ease;
-    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
-}
-.E-Commerce:hover{
-    transform: translateY(-10px);
-    box-shadow: 0 15px 30px rgba(37, 99, 235, 0.2);
-}
+/* ============================= */
+/* MODERN PROJECT SECTION */
+/* ============================= */
 
-.E-Commerce h3 {
-    text-align: center;
-    color:white;
-    padding: 10px;
-}
-.E-Commerce p {
-    color:white;
-    padding: 10px;
-    
-}
-.ecogit{
-    width: 200px;
-    height: 50px;
-    background-color: #d6b9ce;
-    border-radius: 20px;
-    padding: 10px;
-    text-align: center;
-    position: relative;
-    left:90px;
-    top:10px;
-}
-.crud{
-    width: 400px;
-    height: 600px;
-    background-color: #a5a5bd;
-    border-radius: 10px;
-    margin-left: 1070px;
-    position: relative;
-    bottom: 1170px;
-    right: 50px;
-    transition: transform 0.3s ease, box-shadow 0.3s ease;
-    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
-}
-.crud:hover {
-    transform: translateY(-10px); 
-    box-shadow: 0 15px 30px rgba(37, 99, 235, 0.2);
-}
-.crud h3 {
-    text-align: center;
-    color:white;
-    padding: 10px;
-}
-.crud p {
-    color:white;
-    padding: 10px;
-    
-}
-.crudgit{
-    width: 200px;
-    height: 50px;
-    background-color:#d6b9ce;
-    border-radius: 20px;
-    padding: 10px;
-    text-align: center;
-    position: relative;
-    left:90px;
-    top:30px;
-}
-
-/* QA PROJECT SECTION */
-
+.work,
 .QAP {
     width: 100%;
-    min-height: 650px;
-    background-color:  #b6c7ee;
-    padding: 40px;
+    min-height: auto;
+    height: auto;
+    padding: 80px 7%;
+    box-sizing: border-box;
+    background: #f4f7ff;
     position: relative;
-    bottom: 20px;
+    bottom: auto;
 }
 
+.QAP {
+    background: #ffffff;
+}
+
+/* PROJECT HEADING */
+
+.mywork,
 .QAPs {
+    max-width: 750px;
+    margin: 0 auto 45px;
     text-align: center;
-    margin-bottom: 40px;
 }
 
-.QAPs h3 {
-    font-size: 28px;
-    color: white;
+.mywork span,
+.project-subtitle {
+    color: #2563eb;
+    font-size: 15px;
+    font-weight: 700;
+    letter-spacing: 2px;
 }
 
-.QAPs h5 {
-    font-size: 17px;
-    color: black;
-    line-height: 1.7;
-    margin-top: 15px;
-}
-
-/* Two cards in one row */
-
-.QA-cards {
-    display: flex;
-    justify-content: center;
-    align-items: stretch;
-    gap: 40px;
-    flex-wrap: wrap;
-}
-
-.QApro,
-.QApro2 {
-    width: 400px;
-    min-height: 530px;
-    background-color: #bb9898;
-    border-radius: 10px;
-    padding: 15px;
-    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+.mywork h1 {
+    margin: 12px 0;
+    color: #172554;
+    font-size: 38px;
     position: static;
-    transition: transform 0.3s ease;
 }
 
-.QApro:hover,
-.QApro2:hover {
-    transform: translateY(-10px);
+.mywork h1 b {
+    color: #2563eb;
 }
 
-.QAproject h3,
-.QAproject2 h3 {
-    text-align: center;
-    color: white;
-    margin-bottom: 15px;
+.mywork p,
+.QAPs p {
+    color: #64748b;
+    font-size: 16px;
+    line-height: 1.8;
+    position: static;
+    margin-top: 12px;
 }
 
-.QAproject img,
-.QAproject2 img {
+.QAPs h2 {
+    color: #172554;
+    font-size: 32px;
+    margin: 12px 0;
+}
+
+/* PROJECT CARD GRID */
+
+.project-cards {
     width: 100%;
-    height: 250px;
+    max-width: 1200px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 28px;
+    align-items: stretch;
+}
+
+/* INDIVIDUAL CARD */
+
+.project-card {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(15, 23, 42, 0.07);
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+.project-card:hover {
+    transform: translateY(-9px);
+    box-shadow: 0 15px 35px rgba(37, 99, 235, 0.15);
+}
+
+/* PROJECT IMAGE */
+
+.project-card img {
+    width: 100%;
+    height: 220px;
     object-fit: cover;
     display: block;
 }
 
-.QAproject p,
-.QAproject2 p {
-    color: white;
-    padding: 15px 5px;
-    line-height: 1.6;
+/* CARD CONTENT */
+
+.project-content {
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
 }
 
-.QAgit{
-    width: 200px;
-    background-color: #d4abc8;
-    border-radius: 20px;
-    padding: 12px;
-    text-align: center;
-    margin: 15px auto;
-}
-.QAgit2 {
-    width: 200px;
-    background-color: #d4abc8;
-    border-radius: 20px;
-    padding: 12px;
-    text-align: center;
-    margin: 15px auto;
-    position: relative;
-    top:20px
+.project-content h3 {
+    color: #172554;
+    font-size: 21px;
+    margin: 0 0 12px;
 }
 
-.QAgit a,
-.QAgit2 a {
-    color: black;
+.project-content p {
+    color: #64748b;
+    font-size: 14px;
+    line-height: 1.8;
+    margin: 0 0 20px;
+    flex: 1;
+}
+
+/* TECHNOLOGY LABELS */
+
+.project-tech {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 22px;
+}
+
+.project-tech span {
+    background: #eff6ff;
+    color: #1d4ed8;
+    padding: 7px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+/* GITHUB BUTTON */
+
+.project-content a {
+    display: inline-block;
+    width: fit-content;
+    background: #2563eb;
+    color: #ffffff;
     text-decoration: none;
+    padding: 11px 20px;
+    border-radius: 7px;
+    font-size: 14px;
+    font-weight: 600;
+    transition: background 0.3s ease;
 }
+
+.project-content a:hover {
+    background: #1e40af;
+}
+
+/* TABLET */
+
+@media screen and (max-width: 1024px) {
+    .project-cards {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .work,
+    .QAP {
+        padding: 65px 5%;
+    }
+}
+
+/* MOBILE */
+
+@media screen and (max-width: 768px) {
+    .project-cards {
+        grid-template-columns: 1fr;
+        max-width: 450px;
+    }
+
+    .work,
+    .QAP {
+        padding: 50px 18px;
+    }
+
+    .mywork h1 {
+        font-size: 30px;
+    }
+
+    .QAPs h2 {
+        font-size: 26px;
+    }
+
+    .mywork p,
+    .QAPs p {
+        font-size: 14px;
+    }
+
+    .project-card img {
+        height: 210px;
+    }
+}
+
+/* SMALL MOBILE */
+
+@media screen and (max-width: 480px) {
+    .work,
+    .QAP {
+        padding: 40px 15px;
+    }
+
+    .project-content {
+        padding: 19px;
+    }
+
+    .project-content h3 {
+        font-size: 19px;
+    }
+
+    .project-card img {
+        height: 190px;
+    }
+}
+
+/* ACCESSIBILITY */
+
+.project-content a:focus-visible {
+    outline: 3px solid #93c5fd;
+    outline-offset: 4px;
+}
+
 .whatsapp-float {
     position: fixed;
     width: 55px;

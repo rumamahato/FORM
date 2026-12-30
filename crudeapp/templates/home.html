@@ -163,89 +163,160 @@
     </div>    
 </section>
 
+
+<!-- MAIN PROJECTS SECTION -->
 <section class="work" id="projects">
+
     <div class="mywork">
         <span>MY WORK</span>
         <h1>My <b>Projects</b></h1>
-        <p>Here are some of my real projects and practical work.
-        That show my skills and learning journey.</p>
-    </div><br>
-        
-    <div class="momos">
-        <h3>Restaurant Application</h3>
-        <img src="{% static 'images\images (2).jpg' %}" alt="Ruma" width="400px" height="300px">
-        <p>A simple website for a momo restaurant.Customers can see different types of momos,
-            check the menu, and know about the restaurant.</p><br>
-        <div class="momosgit">
-            <a href="https://github.com/rumamahato/restaurant-application.git" target="_blank">
-            Restaurant Application </a>
-        </div>
-    </div>
-    
-    <div class="E-Commerce">
-        <h3>E-Commerce</h3>
-        <img src="{% static 'images\Co-je-projektové-řízení.webp' %}" alt="Ruma" width="400px" height="300px">
-        <p>E-commerce is an online shopping platform where users can view products, add items to their cart,
-             and place orders.It makes buying and selling products easy through the internet.</p><br>
-        <div class="ecogit">
-            <a href="https://github.com/rumamahato/Ecommerce.git" target="_blank">
-            E-Commerce </a>
-        </div>
+        <p>
+            Here are some of my practical projects that show
+            my skills and learning journey.
+        </p>
     </div>
 
-    <div class="crud">
-        <h3>crud</h3>
-        <img src="{% static 'images\3cd6cff7e80f0ce830831ee8f5fd3421404f7bd9-1600x900_9qq4h.webp' %}" alt="Ruma" width="400px" height="300px">
-        <p>CRUD is used to Create, Read, Update, and Delete data in a database.
-            It helps users manage and update information easily.</p><br>
-        <div class="crudgit">
-            <a href="https://github.com/rumamahato/crude.git" target="_blank">Crud</a>
-        </div>
-    </div>    
-    </div>     
-</section><br>
+    <div class="project-cards">
 
+        <!-- Restaurant Project -->
+        <div class="project-card">
+            <img src="{% static 'images/images (2).jpg' %}"
+                 alt="Restaurant Application">
+
+            <div class="project-content">
+                <h3>Restaurant Application</h3>
+
+                <p>
+                    A simple website for a momo restaurant.
+                    Customers can see different types of momos,
+                    check the menu, and know about the restaurant.
+                </p>
+
+                <div class="project-tech">
+                    <span>HTML</span>
+                    <span>CSS</span>
+                    <span>Django</span>
+                </div>
+
+                <a href="https://github.com/rumamahato/restaurant-application.git"
+                   target="_blank" rel="noopener noreferrer">
+                    View on GitHub
+                </a>
+            </div>
+        </div>
+
+        <!-- E-Commerce Project -->
+        <div class="project-card">
+            <img src="{% static 'images/Co-je-projektové-řízení.webp' %}"
+                 alt="E-Commerce Project">
+
+            <div class="project-content">
+                <h3>E-Commerce</h3>
+
+                <p>
+                    E-commerce is an online shopping platform where
+                    users can view products, add items to their cart,
+                    and place orders.
+                </p>
+
+                <div class="project-tech">
+                    <span>Python</span>
+                    <span>Django</span>
+                    <span>HTML/CSS</span>
+                </div>
+
+                <a href="https://github.com/rumamahato/Ecommerce.git"
+                   target="_blank" rel="noopener noreferrer">
+                    View on GitHub
+                </a>
+            </div>
+        </div>
+
+        <!-- CRUD Project -->
+        <div class="project-card">
+            <img src="{% static 'images/3cd6cff7e80f0ce830831ee8f5fd3421404f7bd9-1600x900_9qq4h.webp' %}"
+                 alt="CRUD Project">
+
+            <div class="project-content">
+                <h3>CRUD Application</h3>
+
+                <p>
+                    CRUD is used to Create, Read, Update, and Delete
+                    data in a database. It helps users manage and
+                    update information easily.
+                </p>
+
+                <div class="project-tech">
+                    <span>Python</span>
+                    <span>Django</span>
+                    <span>SQLite</span>
+                </div>
+
+                <a href="https://github.com/rumamahato/crude.git"
+                   target="_blank" rel="noopener noreferrer">
+                    View on GitHub
+                </a>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+
+<!-- QUALITY ASSURANCE PROJECTS -->
 <section class="QAP" id="qa-projects">
 
     <div class="QAPs">
-        <h3>Quality Assurance Projects</h3>
-        <h5>
-            Software QA helps find bugs and make sure websites and applications work properly.<h5>
-            I have learned Manual, Automation, API, and Performance Testing using Selenium, Postman, and JMeter.
-        </h5>
+        <span class="project-subtitle">SOFTWARE TESTING</span>
+        <h2>Quality Assurance Projects</h2>
+
+        <p>
+            Software QA helps find bugs and make sure websites
+            and applications work properly. I have learned Manual,
+            Automation, API, and Performance Testing using
+            Selenium, Postman, and JMeter.
+        </p>
     </div>
 
-    <div class="QA-cards">
-        <!-- First Project -->
-        <div class="QApro">
-            <div class="QAproject">
-                <h3>Automation</h3>
+    <div class="project-cards">
 
-                <img src="{% static 'images/qa-1.jpg' %}" alt="Automation">
+        <!-- Automation Project -->
+        <div class="project-card">
+
+            <img src="{% static 'images/qa-1.jpg' %}"
+                 alt="Automation Project">
+
+            <div class="project-content">
+                <h3>Automation</h3>
 
                 <p>
                     This is a web automation testing project using
                     Selenium WebDriver, Java, and TestNG. It tests
-                    website features and helps identify bugs to improve
-                    software quality.
+                    website features and helps identify bugs to
+                    improve software quality.
                 </p>
 
-                <div class="QAgit">
-                    <a href="https://github.com/rumamahato/Automation-.git"
-                       target="_blank">
-                        Automation
-                    </a>
+                <div class="project-tech">
+                    <span>Selenium</span>
+                    <span>Java</span>
+                    <span>TestNG</span>
                 </div>
+
+                <a href="https://github.com/rumamahato/Automation-.git"
+                   target="_blank" rel="noopener noreferrer">
+                    View on GitHub
+                </a>
             </div>
         </div>
 
-        <!-- Second Project -->
-        <div class="QApro2">
-            <div class="QAproject2">
-                <h3>Automation Test</h3>
+        <!-- Automation Test Project -->
+        <div class="project-card">
 
-                <img src="{% static 'images/Selenium-Automation.png' %}"
-                     alt="Automation Test">
+            <img src="{% static 'images/Selenium-Automation.png' %}"
+                 alt="Automation Test Project">
+
+            <div class="project-content">
+                <h3>Automation Test</h3>
 
                 <p>
                     This project is a Selenium automation testing
@@ -254,17 +325,22 @@
                     and checkout.
                 </p>
 
-                <div class="QAgit2">
-                    <a href="https://github.com/rumamahato/AutomationTest.git"
-                       target="_blank">
-                        Automation Test
-                    </a>
+                <div class="project-tech">
+                    <span>Selenium</span>
+                    <span>Java</span>
+                    <span>TestNG</span>
                 </div>
+
+                <a href="https://github.com/rumamahato/AutomationTest.git"
+                   target="_blank" rel="noopener noreferrer">
+                    View on GitHub
+                </a>
             </div>
         </div>
 
     </div>
 </section>
+
 
 <section class="section" id="contact">
 
