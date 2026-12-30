@@ -6,11 +6,12 @@ section {
     scroll-margin-top: 85px;
 }
 
-.about,
-#contact {
+.about{
     scroll-margin-top: 85px;
 }
-
+#contact {
+    scroll-margin-top: 85;
+}
 body {
     overflow-x: hidden;
     overflow-y: auto;
