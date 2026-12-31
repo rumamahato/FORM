@@ -4,13 +4,16 @@ html {
 
 section {
     scroll-margin-top: 85px;
+    scroll-behavior: smooth;
 }
 
 .about{
     scroll-margin-top: 85px;
+    scroll-behavior: smooth;
 }
 #contact {
     scroll-margin-top: 85;
+    scroll-behavior: smooth;
 }
 body {
     overflow-x: hidden;
@@ -23,19 +26,6 @@ h4{
     font-size: 30px;
     padding:10px;
 }
-/* From Uiverse.io by suda-code */ 
-button {
-  padding: 12.5px 30px;
-  border: 0;
-  border-radius: 100px;
-  background-color: #2ba8fb;
-  color: #ffffff;
-  font-weight: Bold;
-  transition: all 0.5s;
-  -webkit-transition: all 0.5s;
-  position: relative;
-  top:40px;
-}
 
 button:hover {
   background-color: #428ec0;
@@ -46,7 +36,6 @@ button:hover {
 button:active {
   background-color: #3d94cf;
   transition: all 0.25s;
-  -webkit-transition: all 0.25s;
   box-shadow: none;
   transform: scale(0.98);
 }
@@ -333,8 +322,26 @@ button:active {
 .img{
     border-radius: 30px;
 }
-/* Hero Section */
+.download {
+    display: inline-block;
+    background-color: #00aaff;
+    color: rgb(15, 13, 13);
+    border-radius: 10px;
+    padding: 10px 20px;
+    text-decoration: none;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+    font-weight: bold;
+}
 
+.download:hover {
+    background-color: black;
+    color: white;
+    font-weight: bold;
+}
+
+/* Hero Section */
 .hero {
     width: 100%;
     min-height: 580px;
@@ -990,72 +997,6 @@ button:active {
 .project-content a:hover {
     background: #1e40af;
 }
-
-/* TABLET */
-
-@media screen and (max-width: 1024px) {
-    .project-cards {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-    }
-
-    .work,
-    .QAP {
-        padding: 65px 5%;
-    }
-}
-
-/* MOBILE */
-
-@media screen and (max-width: 768px) {
-    .project-cards {
-        grid-template-columns: 1fr;
-        max-width: 450px;
-    }
-
-    .work,
-    .QAP {
-        padding: 50px 18px;
-    }
-
-    .mywork h1 {
-        font-size: 30px;
-    }
-
-    .QAPs h2 {
-        font-size: 26px;
-    }
-
-    .mywork p,
-    .QAPs p {
-        font-size: 14px;
-    }
-
-    .project-card img {
-        height: 210px;
-    }
-}
-
-/* SMALL MOBILE */
-
-@media screen and (max-width: 480px) {
-    .work,
-    .QAP {
-        padding: 40px 15px;
-    }
-
-    .project-content {
-        padding: 19px;
-    }
-
-    .project-content h3 {
-        font-size: 19px;
-    }
-
-    .project-card img {
-        height: 190px;
-    }
-}
-
 /* ACCESSIBILITY */
 
 .project-content a:focus-visible {
@@ -1138,92 +1079,71 @@ button:active {
     padding-top: 15px;
 }
 
-@media (max-width: 768px) {
-    .footer-box {
-        flex-direction: column;
+/* =====================================
+   RESPONSIVE MEDIA QUERY
+===================================== */
+
+/* Large Laptop: 1200px */
+@media (max-width: 1200px) {
+
+    .navbar {
+        padding: 0 35px;
+    }
+
+    .nav-links {
+        gap: 35px;
+    }
+
+    .skills-section {
+        width: 100%;
+    }
+
+    .container {
+        left: 5%;
+    }
+
+    .container2 {
+        left: 10%;
+    }
+
+    .section-info {
+        width: 40%;
+        left: auto;
+        bottom: auto;
     }
 }
 
-/* ============================= */
-/* TABLET RESPONSIVE */
-/* ============================= */
 
-@media screen and (min-width: 769px) and (max-width: 1024px) {
+/* Laptop and Tablet: 1024px */
+@media (max-width: 1024px) {
 
     .navbar {
         padding: 0 25px;
     }
 
     .nav-links {
-        gap: 25px;
+        gap: 20px;
     }
 
     .hero {
-        padding: 40px;
-    }
-
-    .hero-content {
-        width: 55%;
+        padding: 50px 5%;
     }
 
     .hero-content h1 {
         font-size: 35px;
     }
 
-    .hero-image {
-        right: 0;
+    .hero-image img {
+        height: 450px;
     }
 
-    .about {
-        height: auto;
-        min-height: 600px;
+    .about-top {
+        grid-template-columns: 1fr 1fr;
+        gap: 25px;
     }
 
-    .section6,
-    .section7 {
-        height: auto;
-        min-height: 490px;
-        padding: 30px;
-    }
-
-    .skills-section {
-        width: 100%;
-        height: auto;
-        padding: 30px 0;
-    }
-
-    .container,
-    .container2 {
-        width: 42%;
-        margin: 30px 2%;
-        left: auto;
-        top: auto;
-        bottom: auto;
-        display: inline-block;
-        vertical-align: top;
-    }
-
-    .section,
-    .work {
-        width: 100%;
-        height: auto;
-        padding: 30px 0;
-    }
-
-    .momos,
-    .E-Commerce,
-    .crud {
-        width: 30%;
-        height: auto;
-        min-height: 600px;
-        margin: 20px 1%;
-        display: inline-block;
-        position: static;
-        vertical-align: top;
-    }
-
-    .QAP {
-        padding: 30px 15px;
+    .project-cards {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
     }
 
     .contact-container {
@@ -1231,272 +1151,121 @@ button:active {
     }
 
     .registration-box {
-        width: 50%;
+        width: 55%;
     }
 
     .contact-info {
-        width: 50%;
         padding: 15px;
     }
 
-    .contact-box {
-        width: 100%;
+    .skills-section {
+        height: auto;
+        padding: 40px 20px;
+    }
+
+    .container,
+    .container2 {
+        width: 45%;
+        height: 400px;
+        position: static;
+        margin: 25px auto;
     }
 }
 
 
-/* ============================= */
-/* MOBILE RESPONSIVE */
-/* ============================= */
-
-@media screen and (max-width: 768px) {
-
-    html,
-    body {
-        width: 100%;
-        overflow-x: hidden;
-    }
-
-    section {
-        width: 100%;
-        box-sizing: border-box;
-        height: auto !important;
-        min-height: auto;
-        padding: 30px 15px;
-    }
-
-    /* NAVBAR */
+/* Tablet: 768px */
+@media (max-width: 768px) {
 
     .navbar {
-        width: 100%;
         height: auto;
-        min-height: 70px;
-        padding: 15px;
-        flex-direction: column;
+        min-height: 75px;
+        padding: 15px 20px;
+        flex-wrap: wrap;
         gap: 15px;
     }
 
     .nav-links {
-        display: flex;
-        flex-wrap: wrap;
+        width: 100%;
         justify-content: center;
-        gap: 15px;
+        flex-wrap: wrap;
+        gap: 20px;
     }
-
-    .nav-links a {
-        font-size: 14px;
-    }
-
-    /* HERO */
 
     .hero {
-        width: 100%;
-        min-height: auto;
-        padding: 35px 20px;
         flex-direction: column;
         text-align: center;
-        gap: 30px;
+        padding: 45px 6%;
     }
 
     .hero-content {
         width: 100%;
     }
 
-    .hero-content h1 {
-        font-size: 30px;
-    }
-
-    .hero-content h2 {
-        font-size: 22px;
-    }
-
     .hero-content p {
-        font-size: 15px;
+        margin: auto;
     }
 
+    .hero-tech,
     .hero-buttons {
         justify-content: center;
-        flex-wrap: wrap;
     }
 
     .hero-image {
-        position: static;
-        right: auto;
-        bottom: auto;
+        width: 75%;
+        max-width: 350px;
     }
 
     .hero-image img {
-        max-width: 100%;
-        height: auto;
+        height: 400px;
     }
 
-    /* ABOUT */
-
-    .about {
-        width: 100%;
-        height: auto;
-        padding: 30px 15px;
+    .about-top {
+        grid-template-columns: 1fr;
     }
 
-    /* EDUCATION */
-
-    .education1 {
-        font-size: 26px;
-    }
-
-    .card {
-        width: 100%;
-        max-width: 350px;
-        margin: 15px auto;
-        height: auto;
-    }
-
-    .see-line,
-    .location {
-        margin-left: 0;
-    }
-
-    /* TRAINING */
-
-    .section6,
-    .section7 {
-        width: 100%;
-        height: auto;
-        padding: 30px 15px;
-    }
-
-    .django,
-    #django,
-    .image3,
-    .QA,
-    #QA,
-    .image4 {
-        position: static;
-        left: auto;
-        right: auto;
-        top: auto;
-        bottom: auto;
+    .about-left {
         text-align: center;
-        padding: 15px;
     }
 
-    .image3 img,
-    .image4 img {
-        max-width: 100%;
-        height: auto;
+    .about-left p {
+        margin: auto;
     }
 
-    /* SKILLS */
-
-    .skills-section {
-        width: 100%;
-        height: auto;
-        position: static;
-        padding: 30px 15px;
+    .training-container,
+    .qa-container {
+        grid-template-columns: 1fr;
     }
 
-    .container,
-    .container2 {
-        width: 100%;
-        max-width: 500px;
-        height: auto;
-        min-height: 350px;
-        margin: 25px auto;
-        position: static;
-        left: auto;
-        top: auto;
-        bottom: auto;
-        transform: none;
+    .training-image,
+    .qa-image {
+        order: 2;
     }
 
-    .container:hover,
-    .container2:hover {
-        transform: translateY(-5px);
+    .training-image img,
+    .qa-image img {
+        max-width: 300px;
+        height: 350px;
     }
 
-    /* PROJECTS */
-
-    .section,
-    .work {
-        width: 100%;
-        height: auto;
-        position: static;
-        padding: 30px 15px;
+    .project-cards {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 18px;
     }
-
-    .momos,
-    .E-Commerce,
-    .crud {
-        width: 100%;
-        max-width: 400px;
-        height: auto;
-        min-height: 500px;
-        margin: 25px auto;
-        position: static;
-    }
-
-    .momosgit,
-    .ecogit,
-    .crudgit {
-        position: static;
-        margin: 20px auto;
-    }
-
-    /* QA PROJECTS */
-
-    .QAP {
-        width: 100%;
-        height: auto;
-        padding: 30px 15px;
-        position: static;
-    }
-
-    .QA-cards {
-        flex-direction: column;
-        align-items: center;
-        gap: 25px;
-    }
-
-    .QApro,
-    .QApro2 {
-        width: 100%;
-        max-width: 400px;
-        min-height: auto;
-    }
-
-    /* CONTACT */
 
     #contact {
-        width: 100%;
         height: auto;
-        padding: 30px 15px;
     }
 
     .contact-container {
         flex-direction: column;
-        gap: 25px;
     }
 
-    .registration-box {
-        width: 100%;
-        padding: 15px;
-    }
-
-    #contact .form-row {
-        grid-template-columns: 1fr;
-        gap: 15px;
-    }
-
+    .registration-box,
     .contact-info {
         width: 100%;
-        padding: 15px;
     }
 
-    .contact-box {
-        width: 100%;
-        height: auto;
-    }
-
+    .contact-box,
     .section-info {
         width: 100%;
         height: auto;
@@ -1509,36 +1278,146 @@ button:active {
 
     .detail-item iframe {
         width: 100%;
-        max-width: 100%;
-        position: static;
+        right: 0;
     }
 
-    /* FOOTER */
+    .footer-box {
+        flex-wrap: wrap;
+    }
+}
+
+
+/* Mobile: 425px */
+@media (max-width: 425px) {
+
+    .navbar {
+        padding: 15px;
+    }
+
+    .logo {
+        font-size: 17px;
+    }
+
+    .nav-links {
+        gap: 12px;
+    }
+
+    .nav-links a {
+        font-size: 13px;
+    }
+
+    .hero {
+        padding: 35px 18px;
+    }
+
+    .hero-content h1 {
+        font-size: 30px;
+    }
+
+    .hero-content h2 {
+        font-size: 19px;
+    }
+
+    .hero-image {
+        width: 90%;
+    }
+
+    .hero-image img {
+        height: 350px;
+    }
+
+    .hero-buttons {
+        flex-wrap: wrap;
+    }
+
+    .about {
+        padding: 35px 18px;
+    }
+
+    .about-left h2,
+    .education-section h2 {
+        font-size: 30px;
+    }
+
+    .education-item {
+        padding: 18px;
+        gap: 15px;
+    }
+
+    .education-dot {
+        min-width: 42px;
+        height: 42px;
+        font-size: 14px;
+    }
+
+    .training-content,
+    .qa-content {
+        padding: 18px;
+    }
+
+    .project-cards {
+        grid-template-columns: 1fr;
+    }
+
+    .work,
+    .QAP {
+        padding: 50px 18px;
+    }
+
+    .mywork h1 {
+        font-size: 30px;
+    }
+
+    .skills-section {
+        width: 100%;
+        height: auto;
+    }
+
+    .container,
+    .container2 {
+        width: 100%;
+        height: auto;
+        min-height: 350px;
+        margin: 25px 0;
+    }
+
+    .ol {
+        font-size: 16px;
+    }
+
+    #contact {
+        padding: 30px 15px;
+    }
+
+    #contact .form-row {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+
+    .registration-box {
+        padding: 15px;
+    }
+
+    .contact-info h2 {
+        font-size: 27px;
+    }
 
     .footer {
-        padding: 30px 20px;
+        padding: 30px 20px 15px;
     }
 
     .footer-box {
         flex-direction: column;
         gap: 25px;
     }
-
 }
 
 
-/* ============================= */
-/* SMALL IPHONE */
-/* ============================= */
-
-@media screen and (max-width: 480px) {
-
-    .navbar {
-        padding: 12px 10px;
-    }
+/* Small Mobile: 375px */
+@media (max-width: 375px) {
 
     .nav-links {
-        gap: 10px;
+        gap: 9px;
     }
 
     .nav-links a {
@@ -1546,54 +1425,79 @@ button:active {
     }
 
     .hero-content h1 {
-        font-size: 25px;
+        font-size: 26px;
     }
 
     .hero-content h2 {
-        font-size: 19px;
+        font-size: 17px;
     }
 
-    .hero-content p {
-        font-size: 14px;
+    .hero-buttons .btn,
+    .hero-buttons .btn-outline {
+        padding: 11px 15px;
+        font-size: 13px;
     }
 
-    h4 {
-        font-size: 23px;
+    .education-info h3 {
+        font-size: 17px;
     }
 
-    .education1 {
-        font-size: 24px;
-    }
-
-    .card-body {
-        padding: 15px;
-    }
-
-    .container,
-    .container2 {
-        padding: 15px;
-    }
-
-    .momos,
-    .E-Commerce,
-    .crud {
-        padding: 15px;
-    }
-
-    .QAPs h3 {
-        font-size: 23px;
-    }
-
-    .registration-box h4 {
-        font-size: 23px;
+    .project-content {
+        padding: 18px;
     }
 
     .whatsapp-float {
         width: 48px;
         height: 48px;
+        font-size: 28px;
         right: 15px;
         bottom: 15px;
-        font-size: 28px;
+    }
+}
+
+
+/* Extra Small Mobile: 320px */
+@media (max-width: 320px) {
+
+    .navbar {
+        padding: 12px 8px;
     }
 
+    .nav-links {
+        gap: 7px;
+    }
+
+    .nav-links a {
+        font-size: 11px;
+    }
+
+    .hero-content h1 {
+        font-size: 23px;
+    }
+
+    .hero-image img {
+        height: 280px;
+    }
+
+    .about-left h2,
+    .education-section h2 {
+        font-size: 25px;
+    }
+
+    .education-item {
+        gap: 10px;
+        padding: 12px;
+    }
+
+    .registration-box {
+        padding: 10px;
+    }
+
+    .contact-info {
+        padding: 10px;
+    }
+
+    .project-content {
+        padding: 14px;
+    }
 }

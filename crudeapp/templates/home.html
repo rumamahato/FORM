@@ -27,6 +27,7 @@
         <a href="#skills">Skills</a>
         <a href="#projects">Projects</a>
         <a href="#contact">Contact</a>
+        
     </div>
 </nav>
 <div class="hero" id="home">
@@ -46,11 +47,15 @@
             interested in learning new technologies and
             improving my development skills.
         </p>
-                <div class="hero-buttons">
-            <a href="#contact" class="btn">Contact Me ↗</a>
+        <div class="hero-buttons">
+            <a href="#contact" class="btn">Contact Me</a>
             <a href="#about" class="btn-outline">About Me</a>
+            <a href="{% static 'images\2a5aff8e-27ff-40cd-92bd-6b9772139378.png' %}" class="download"
+                download="Ruma_Mahato_CV.pdf" class="download-btn">
+                Download CV
+            </a>
         </div>
-
+       
     </div>
 
     <div class="hero-image">
@@ -484,8 +489,6 @@
 
     </div>
 </section>
-
-
 <section class="section" id="contact">
 
     <div class="contact-container">
@@ -636,6 +639,24 @@
 <!-- Footer Section End -->
 
 </div>
+/* -----for dark mode ------*/
+<script>
+let mode = document.getElementById("darkmode");
+
+mode.onclick = function() {
+
+    if (mode.checked) {
+        document.body.style.backgroundColor = "#121212";
+        document.body.style.color = "white";
+    }
+
+    else {
+        document.body.style.backgroundColor = "white";
+        document.body.style.color = "black";
+    }
+
+}
+</script> 
     <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>
