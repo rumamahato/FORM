@@ -79,7 +79,7 @@ button:active {
     text-align: left;
     padding: 10px;
     font-size: 17px;
-    box-shadow: 0 2px 10px rgba(19, 18, 18, 0.966);
+   
 }
 
 .active label {
@@ -321,16 +321,13 @@ button:active {
     border-radius: 30px;
 }
 .download {
-    display: inline-block;
-    background-color: #00aaff;
-    color: rgb(15, 13, 13);
-    border-radius: 10px;
-    padding: 10px 20px;
+    padding: 13px 23px;
+    background: #ff9b54;
+    color: #03060c;
+    border-radius: 6px;
     text-decoration: none;
-    font-size: 16px;
-    cursor: pointer;
-    transition: 0.3s;
     font-weight: bold;
+    transition: 0.3s;
 }
 
 .download:hover {
@@ -459,31 +456,6 @@ button:active {
     height: 540px;
 }
 
-/* Image Caption */
-.image-caption {
-    position: relative;
-    z-index: 2;
-    width: 85%;
-    margin: -35px auto 0;
-    padding: 15px;
-    background: #203c5d;
-    border: 1px solid #46617c;
-    border-radius: 10px;
-    display: flex;
-    flex-direction: column;
-    gap: 5px;
-}
-
-.image-caption strong {
-    color: #ffb477;
-    font-size: 16px;
-}
-
-.image-caption span {
-    color: #c4cedd;
-    font-size: 12px;
-}
-
 .about {
     width: 100%;
     padding: 40px 8%;
@@ -518,10 +490,6 @@ button:active {
 .about-left h2 span,
 .education-section h2 span {
     color: #ff9b54;
-}
-
-.about-left h3 {
-    font-size: 25px;
 }
 
 .about-left p {
@@ -601,6 +569,7 @@ button:active {
     border: 1px solid #385675;
     border-radius: 18px;
     transition: 0.3s;
+    margin-left: 20px;
 }
 
 .training-content:hover {
@@ -611,6 +580,7 @@ button:active {
 .training-content h3 {
     font-size: 25px;
     margin: 15px 0;
+    color:white;
 }
 
 .training-content p {
@@ -666,11 +636,11 @@ button:active {
 /* QA Training Container */
 
 .qa-container {
+    
     display: grid;
     grid-template-columns: 0.8fr 1.2fr;
     align-items: center;
     gap: 40px;
-    margin-top: 50px;
 }
 
 /* QA Content */
@@ -681,6 +651,9 @@ button:active {
     border: 1px solid #385675;
     border-radius: 18px;
     transition: 0.3s;
+    color: white;    
+    position: relative;
+    top:35px;
 }
 
 .qa-content:hover {
@@ -757,7 +730,7 @@ button:active {
 
 .skills-section{
     width: 1500px;
-    height: 580px;
+    height: 520px;
     background-color: #b6c7ee;
     position: relative;
     bottom:50px;
@@ -777,12 +750,9 @@ button:active {
     position: relative;
     left:160px;
     top:60px;
-    box-shadow: 0 2px 10px rgba(19, 18, 18, 0.966);
-    transition: transform 0.5s ease;
-    transform: rotate(0deg);
 }
 .container:hover {
-    transform: rotate(5deg) scale(1.03);
+    transform: translateY(-5px);
     box-shadow: 0px 10px 25px rgba(0,0,0,0.3);
 }
 .container h1{
@@ -806,12 +776,9 @@ button:active {
     position: relative;
     bottom:340px;
     left:280px;
-    box-shadow: 0 2px 10px rgba(19, 18, 18, 0.966);
-    transition: transform 0.5s ease;
-    transform: rotate(0deg);
 }
 .container2:hover {
-    transform: rotate(5deg) scale(1.03);
+    transform: translateY(-5px);
     box-shadow: 0px 10px 25px rgba(0,0,0,0.3);
 }
 .container2 h1{
@@ -867,7 +834,6 @@ button:active {
     text-align: center;
 }
 
-.mywork span,
 .project-subtitle {
     color: #2563eb;
     font-size: 15px;
@@ -876,7 +842,7 @@ button:active {
 }
 
 .mywork h1 {
-    margin: 12px 0;
+    margin: 2px 0;
     color: #172554;
     font-size: 38px;
     position: static;
@@ -886,8 +852,7 @@ button:active {
     color: #2563eb;
 }
 
-.mywork p,
-.QAPs p {
+.mywork p {
     color: #64748b;
     font-size: 16px;
     line-height: 1.8;
@@ -895,17 +860,13 @@ button:active {
     margin-top: 12px;
 }
 
-.QAPs h2 {
-    color: #172554;
-    font-size: 32px;
-    margin: 12px 0;
-}
 .project-cards {
     width: 100%;
-    max-width: 1200px;
-    margin: auto;
+    max-width: 850px;
+    margin: 0 auto;
+
     display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
+    grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 28px;
     align-items: stretch;
 }
@@ -1018,59 +979,125 @@ button:active {
 }
 
 .footer {
-    background: #3b3636;
+    background: linear-gradient(135deg, #111827, #26364b);
     color: white;
-    padding: 40px 50px 15px;
+    padding: 55px 7% 20px;
+    border-top: 3px solid #00aaff;
 }
 
+/* FOOTER MAIN BOX */
 .footer-box {
-    display: flex;
-    justify-content: space-between;
-    gap: 40px;
+    display: grid;
+    grid-template-columns: 1fr 0.7fr 1.3fr;
+    gap: 45px;
+    align-items: start;
+    max-width: 1200px;
+    margin: auto;
 }
 
-.footer-contact a {
+/* ALL HEADINGS */
+.footer h3,
+.footer h4 {
+    color: #00aaff;
+    font-size: 21px;
+    margin: 0 0 22px;
+    position: relative;
+}
+
+/* HEADING UNDERLINE */
+.footer h3::after,
+.footer h4::after {
+    content: "";
+    display: block;
+    width: 40px;
+    height: 3px;
+    background: #00aaff;
+    margin-top: 9px;
+    border-radius: 5px;
+    display: none;
+}
+.footer-col h4 {
+    margin-left: 0;
+    padding-left: 0;
+    text-align: left;
+}
+
+
+/* EDUCATION */
+.education {
+    padding-left: 20px;
+}
+
+.education li {
+    margin-bottom: 15px;
+    color: #d1d5db;
+    line-height: 1.6;
+}
+
+/* QUICK LINKS */
+.link a {
+    display: block;
+    color: #d1d5db;
+    text-decoration: none;
+    margin-bottom: 13px;
+    transition: 0.3s ease;
+}
+
+.link a:hover {
+    color: #00aaff;
+    transform: translateX(7px);
+}
+
+/* CONTACT */
+.footer-contact p {
+    color: #d1d5db;
+    font-size: 14px;
+    margin-bottom: 15px;
+    line-height: 1.8;
+    overflow-wrap: anywhere;
+}
+
+.footer-contact p a {
     color: white;
     text-decoration: none;
     transition: 0.3s;
 }
-.footer h3 {
-    color: white;
-    margin-bottom: 20px;
-}
 
-.footer h3 span {
+.footer-contact p a:hover {
     color: #00aaff;
 }
 
-.footer p {
-    line-height: 1.8;
-}
-.footer-col h4 {
-    text-align: left;
-}
-.education li {
-    margin-bottom: 12px;
+/* SOCIAL LINKS */
+.social-links {
+    display: flex;
+    gap: 15px;
+    margin-top: 22px;
 }
 
-.link a,
 .social-links a {
-    display: block;
+    display: inline-block;
     color: white;
+    background: #34465d;
+    padding: 9px 17px;
+    border-radius: 7px;
     text-decoration: none;
-    margin-bottom: 15px;
+    transition: 0.3s ease;
 }
 
-.link a:hover,
 .social-links a:hover {
-    color: #00aaff;
+    background: #00aaff;
+    color: #111827;
+    transform: translateY(-4px);
 }
 
+/* FOOTER BOTTOM */
 .footer-bottom {
     text-align: center;
-    border-top: 1px solid gray;
-    margin-top: 30px;
-    padding-top: 15px;
+    border-top: 1px solid #526174;
+    margin-top: 45px;
+    padding-top: 20px;
+    color: #cbd5e1;
+    font-size: 14px;
 }
 
 /* =====================================
