@@ -1495,39 +1495,3 @@ button:active {
         padding: 14px;
     }
 }
-/* Pixel 9 Pro and Mobile Skills Section */
-@media (max-width: 480px) {
-
-    .skills-section {
-        width: 100%;
-        height: auto;
-        min-height: auto;
-        padding: 30px 15px;
-        bottom: 0;
-        box-sizing: border-box;
-    }
-
-    .skills-heading {
-        top: 0;
-        margin-bottom: 25px;
-    }
-
-    .container,
-    .container2 {
-        width: 100%;
-        max-width: 100%;
-        height: auto;
-        min-height: 350px;
-        position: relative;
-        left: 0;
-        top: 0;
-        bottom: 0;
-        margin: 20px auto;
-        box-sizing: border-box;
-    }
-
-    .container:hover,
-    .container2:hover {
-        transform: scale(1.01);
-    }
-}
