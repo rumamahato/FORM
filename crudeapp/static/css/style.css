@@ -45,7 +45,6 @@ button:active {
     height: auto;
     padding: 40px 20px;
     box-sizing: border-box;
-
 }
 .contact-container {
     display: flex;
@@ -57,11 +56,7 @@ button:active {
     margin: auto;
     box-sizing: border-box;
 }
-.section{
-    width:100%;
-    height:850px;
-    background-color: #202225;
-}
+
 /* Left Side Contact Form */
 .registration-box {
     width: 50%;
@@ -350,7 +345,7 @@ button:active {
     justify-content: space-between;
     align-items: center;
     gap: 50px;
-    background: #202225;
+    background: #0d3169;
     color: white;
     box-sizing: border-box;
 }
@@ -464,9 +459,9 @@ button:active {
 .about {
     width: 100%;
     padding: 40px 8%;
-    background: #fdfeff;
+    background: #101e35;
     box-sizing: border-box;
-    color: rgb(7, 7, 7);
+    color: white;
 }
 .about-top {
     display: grid;
@@ -498,15 +493,14 @@ button:active {
 }
 
 .about-left p {
-    color: #030303;
+    color: #c4cedd;
     line-height: 1.9;
-    font-size: 20px;
+    font-size: 16px;
     max-width: 600px;
 }
 
 .education-section h2 {
     margin-bottom: 35px;
-    color:white;
 }
 
 .education-timeline {
@@ -556,9 +550,7 @@ button:active {
 .education-info small {
     color: #c4cedd;
 }
-.training{
-    background-color: #202225;;
-}
+
 .training-section {
     margin-top: 60px;
 }
@@ -807,6 +799,11 @@ button:active {
     position: relative;
     top: 20px;
 }
+.section{
+    width:100%;
+    height:850px;
+    background-color: #abbde6;
+}
 
 /* ============================= */
 /* MODERN PROJECT SECTION */
@@ -819,13 +816,13 @@ button:active {
     height: auto;
     padding: 80px 7%;
     box-sizing: border-box;
-    background: #202225;;
+    background: #a9bde9;
     position: relative;
     bottom: auto;
 }
 
 .QAP {
-    background: #fcf9f9;
+    background: #ddd3d3;
 }
 
 /* PROJECT HEADING */
@@ -838,7 +835,7 @@ button:active {
 }
 
 .project-subtitle {
-    color: #054ce6;
+    color: #2563eb;
     font-size: 15px;
     font-weight: 700;
     letter-spacing: 2px;
@@ -846,17 +843,17 @@ button:active {
 
 .mywork h1 {
     margin: 2px 0;
-    color: #043bee;
+    color: #172554;
     font-size: 38px;
     position: static;
 }
 
 .mywork h1 b {
-    color:#043bee;
+    color: #2563eb;
 }
 
 .mywork p {
-    color: #1d2127;
+    color: #64748b;
     font-size: 16px;
     line-height: 1.8;
     position: static;
@@ -912,7 +909,7 @@ button:active {
 }
 
 .project-content p {
-    color: #0a0b0c;
+    color: #64748b;
     font-size: 14px;
     line-height: 1.8;
     margin: 0 0 20px;
@@ -982,10 +979,10 @@ button:active {
 }
 
 .footer {
-    background:white;
-    color: rgb(2, 2, 2);
+    background: linear-gradient(135deg, #111827, #26364b);
+    color: white;
     padding: 55px 7% 20px;
-   
+    border-top: 3px solid #00aaff;
 }
 
 /* FOOTER MAIN BOX */
@@ -1001,7 +998,7 @@ button:active {
 /* ALL HEADINGS */
 .footer h3,
 .footer h4 {
-    color: #004364;
+    color: #00aaff;
     font-size: 21px;
     margin: 0 0 22px;
     position: relative;
@@ -1014,7 +1011,7 @@ button:active {
     display: block;
     width: 40px;
     height: 3px;
-    background: #004364;
+    background: #00aaff;
     margin-top: 9px;
     border-radius: 5px;
     display: none;
@@ -1033,27 +1030,27 @@ button:active {
 
 .education li {
     margin-bottom: 15px;
-    color: #08090a;
+    color: #d1d5db;
     line-height: 1.6;
 }
 
 /* QUICK LINKS */
 .link a {
     display: block;
-    color: #060607;
+    color: #d1d5db;
     text-decoration: none;
     margin-bottom: 13px;
     transition: 0.3s ease;
 }
 
 .link a:hover {
-    color: #ff0202;
+    color: #00aaff;
     transform: translateX(7px);
 }
 
 /* CONTACT */
 .footer-contact p {
-    color: #020202;
+    color: #d1d5db;
     font-size: 14px;
     margin-bottom: 15px;
     line-height: 1.8;
@@ -1061,13 +1058,13 @@ button:active {
 }
 
 .footer-contact p a {
-    color: rgb(3, 3, 3);
+    color: white;
     text-decoration: none;
     transition: 0.3s;
 }
 
 .footer-contact p a:hover {
-    color: #fd00be;
+    color: #00aaff;
 }
 
 /* SOCIAL LINKS */
@@ -1079,7 +1076,7 @@ button:active {
 
 .social-links a {
     display: inline-block;
-    color: rgb(253, 253, 253);
+    color: white;
     background: #34465d;
     padding: 9px 17px;
     border-radius: 7px;
@@ -1088,18 +1085,18 @@ button:active {
 }
 
 .social-links a:hover {
-    background: #014d74;
-    color: #fafbfc;
+    background: #00aaff;
+    color: #111827;
     transform: translateY(-4px);
 }
 
 /* FOOTER BOTTOM */
 .footer-bottom {
     text-align: center;
-    border-top: 1px solid #314053;
+    border-top: 1px solid #526174;
     margin-top: 45px;
     padding-top: 20px;
-    color: #030303;
+    color: #cbd5e1;
     font-size: 14px;
 }
 
