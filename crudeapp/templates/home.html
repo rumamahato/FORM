@@ -125,7 +125,7 @@
 <!-- Professional Training -->
 
 <div class="education-section training-section">
-    <h2>Professional <span>Training.</span></h2>
+    <h2>Professional <span>Training</span></h2>
 
     <div class="training-container">
 
@@ -205,14 +205,27 @@
 
 </div><br><br>
 
+
 <section class="skills-section" id="skills">
+
     <div class="skills-heading">
         <h2>My Skills</h2>
     </div>
-    <div class="container">
-        <h1>Python & Django</h1><br>
-         <p>Skills related to web development and programming.</p><br>
-           <ol class="ol" type="i">
+
+    <div class="skills-wrapper">
+
+        <!-- Python & Django -->
+        <div class="skill-card">
+
+            <div class="skill-icon"></div>
+
+            <h2>Python & Django</h2>
+
+            <p class="skill-description">
+                Skills related to web development and programming.
+            </p>
+
+            <ol class="skill-list" type="i">
                 <li>Python</li>
                 <li>Django</li>
                 <li>HTML & CSS</li>
@@ -221,11 +234,21 @@
                 <li>db.SQLite</li>
                 <li>Git & GitHub</li>
             </ol>
-    </div>
-    <div class="container2">
-        <h1>Software QA</h1><br>
-        <p>Skills related to software testing and quality.</p><br>
-         <ol class="ol" type="i">
+
+        </div>
+
+        <!-- Software QA -->
+        <div class="skill-card">
+
+            <div class="skill-icon"></div>
+
+            <h2>Software QA</h2>
+
+            <p class="skill-description">
+                Skills related to software testing and quality.
+            </p>
+
+            <ol class="skill-list" type="i">
                 <li>Manual Testing</li>
                 <li>Automation Testing</li>
                 <li>Selenium WebDriver</li>
@@ -233,9 +256,14 @@
                 <li>API Testing (Postman)</li>
                 <li>Performance Testing (JMeter)</li>
                 <li>Bug Reporting</li>
-            <ol>
-    </div>    
+            </ol>
+
+        </div>
+
+    </div>
+
 </section>
+
 <section class="work" id="projects">
     <div class="mywork">
         <h1>My <b>Projects</b></h1>
@@ -393,15 +421,15 @@
         <span class="project-subtitle">SOFTWARE TESTING</span>
     </div>
 
-    <div class="project-cards">
+    <div class="project-cards1">
 
         <!-- Automation Project -->
-        <div class="project-card">
+        <div class="project-card1">
 
             <img src="{% static 'images/qa-1.jpg' %}"
                  alt="Automation Project">
 
-            <div class="project-content">
+            <div class="project-content1">
                 <h3>Automation</h3>
 
                 <p>
@@ -411,7 +439,7 @@
                     improve software quality.
                 </p>
 
-                <div class="project-tech">
+                <div class="project-tech1">
                     <span>Selenium</span>
                     <span>Java</span>
                     <span>TestNG</span>
@@ -425,12 +453,12 @@
         </div>
 
         <!-- Automation Test Project -->
-        <div class="project-card">
+        <div class="project-card1">
 
             <img src="{% static 'images/Selenium-Automation.png' %}"
                  alt="Automation Test Project">
 
-            <div class="project-content">
+            <div class="project-content1">
                 <h3>Automation Test</h3>
 
                 <p>
@@ -440,7 +468,7 @@
                     and checkout.
                 </p>
 
-                <div class="project-tech">
+                <div class="project-tech1">
                     <span>Selenium</span>
                     <span>Java</span>
                     <span>TestNG</span>
