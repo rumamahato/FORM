@@ -1,0 +1,45 @@
+body{
+    background-color: aqua !important;
+}
+/* Login Logo */
+.login-logo img {
+    width: 150px;
+    height: 200px;
+}
+
+/* Login Page Background */
+.login-page {
+    background-color: rgb(95, 221, 221) !important;
+}
+
+/* Sidebar Logo */
+.brand-link .brand-image {
+    width: 45px !important;
+    height: 45px !important;
+    max-height: 45px !important;
+    object-fit: contain !important;
+    border-radius: 50% !important;
+}
+/* Brand Name */
+.brand-link .brand-text {
+    font-size: 18px !important;
+    font-weight: bold !important;
+}
+
+/* Welcome Text */
+.login-box-msg {
+    font-size: 25px !important;
+    color: rgb(108, 108, 238) !important;
+    font-weight: bold !important;
+}
+
+/* Login Button */
+.login-box .btn-primary {
+    background-color: rgb(113, 164, 194) !important;
+    color: rgb(19, 7, 7) !important;
+}
+
+/* Login Button Hover */
+.login-box .btn-primary:hover {
+    background-color: rgb(240, 98, 192) !important;
+}
